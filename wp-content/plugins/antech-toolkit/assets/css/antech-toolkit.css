@@ -1,0 +1,295 @@
+/* ==========================================================================
+   Antech Toolkit & AI Assistant Stylesheet
+   Nhe, khong phu thuoc thu vien ngoai, toi uu Core Web Vitals & Mobile
+   ========================================================================== */
+
+/* --- 1. Thanh lien he noi Zalo / Facebook / Hotline (Goc trai duoi) --- */
+.antech-contact-bar {
+	position: fixed;
+	left: 16px;
+	bottom: 20px;
+	z-index: 9990;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.antech-contact-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 8px 14px 8px 8px;
+	border-radius: 999px;
+	color: #ffffff !important;
+	text-decoration: none !important;
+	font-size: 13px;
+	font-weight: 600;
+	box-shadow: 0 6px 18px rgba(15, 23, 42, 0.18);
+	transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.antech-contact-btn:hover {
+	transform: translateY(-2px);
+	opacity: 0.96;
+}
+
+.antech-contact-btn__badge {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 30px;
+	height: 30px;
+	border-radius: 50%;
+	background: rgba(255, 255, 255, 0.2);
+	font-size: 11px;
+	font-weight: 800;
+}
+
+.antech-contact-btn--zalo {
+	background: #0068ff;
+}
+
+.antech-contact-btn--fb {
+	background: #1877f2;
+}
+
+.antech-contact-btn--tel {
+	background: #10b981;
+}
+
+/* --- 2. Shortcode [antech_specs] --- */
+.antech-specs-card {
+	margin: 24px 0;
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 12px;
+	overflow: hidden;
+	box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04);
+}
+
+.antech-specs-card__title {
+	margin: 0;
+	padding: 12px 18px;
+	background: #0f172a;
+	color: #ffffff;
+	font-size: 1rem;
+	font-weight: 700;
+}
+
+.antech-specs-table {
+	width: 100%;
+	border-collapse: collapse;
+	margin: 0;
+	font-size: 0.92rem;
+}
+
+.antech-specs-table tr:nth-child(even) {
+	background: #f8fafc;
+}
+
+.antech-specs-table th,
+.antech-specs-table td {
+	padding: 11px 16px;
+	border-bottom: 1px solid #e2e8f0;
+	text-align: left;
+	vertical-align: top;
+}
+
+.antech-specs-table th {
+	width: 34%;
+	color: #334155;
+	font-weight: 600;
+}
+
+.antech-specs-table td {
+	color: #0f172a;
+}
+
+/* --- 3. Widget Antech AI Assistant (Goc phai duoi) --- */
+.antech-chat-root {
+	position: fixed;
+	right: 18px;
+	bottom: 20px;
+	z-index: 9995;
+	font-family: inherit;
+}
+
+.antech-chat-toggle {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	padding: 12px 18px;
+	border: none;
+	border-radius: 999px;
+	background: linear-gradient(135deg, #0f172a, #2563eb);
+	color: #ffffff;
+	font-size: 14px;
+	font-weight: 600;
+	cursor: pointer;
+	box-shadow: 0 8px 24px rgba(37, 99, 235, 0.35);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.antech-chat-toggle:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 10px 28px rgba(37, 99, 235, 0.45);
+}
+
+.antech-chat-toggle__dot {
+	width: 9px;
+	height: 9px;
+	border-radius: 50%;
+	background: #22c55e;
+	box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.3);
+}
+
+.antech-chat-panel {
+	position: absolute;
+	right: 0;
+	bottom: 58px;
+	width: 350px;
+	max-width: calc(100vw - 32px);
+	height: 460px;
+	max-height: 72vh;
+	display: flex;
+	flex-direction: column;
+	background: #ffffff;
+	border: 1px solid #e2e8f0;
+	border-radius: 16px;
+	box-shadow: 0 16px 40px rgba(15, 23, 42, 0.22);
+	overflow: hidden;
+}
+
+.antech-chat-panel[hidden] {
+	display: none;
+}
+
+.antech-chat-panel__header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 14px 16px;
+	background: linear-gradient(135deg, #0f172a, #1d4ed8);
+	color: #ffffff;
+}
+
+.antech-chat-panel__title {
+	display: block;
+	font-size: 14px;
+	line-height: 1.2;
+}
+
+.antech-chat-panel__subtitle {
+	display: block;
+	font-size: 11px;
+	opacity: 0.85;
+	margin-top: 2px;
+}
+
+.antech-chat-close {
+	background: transparent;
+	border: none;
+	color: #ffffff;
+	font-size: 22px;
+	line-height: 1;
+	cursor: pointer;
+	padding: 2px 6px;
+}
+
+.antech-chat-messages {
+	flex: 1;
+	padding: 14px;
+	overflow-y: auto;
+	background: #f8fafc;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+}
+
+.antech-chat-msg {
+	max-width: 86%;
+	padding: 10px 13px;
+	border-radius: 14px;
+	font-size: 13.5px;
+	line-height: 1.48;
+	white-space: pre-wrap;
+	word-break: break-word;
+}
+
+.antech-chat-msg--bot {
+	align-self: flex-start;
+	background: #ffffff;
+	color: #0f172a;
+	border: 1px solid #e2e8f0;
+	border-bottom-left-radius: 4px;
+}
+
+.antech-chat-msg--user {
+	align-self: flex-end;
+	background: #2563eb;
+	color: #ffffff;
+	border-bottom-right-radius: 4px;
+}
+
+.antech-chat-form {
+	display: flex;
+	gap: 8px;
+	padding: 10px;
+	background: #ffffff;
+	border-top: 1px solid #e2e8f0;
+}
+
+.antech-chat-input {
+	flex: 1;
+	padding: 9px 12px;
+	border: 1px solid #cbd5e1;
+	border-radius: 10px;
+	font-size: 13.5px;
+	outline: none;
+}
+
+.antech-chat-input:focus {
+	border-color: #2563eb;
+}
+
+.antech-chat-submit {
+	padding: 9px 14px;
+	border: none;
+	border-radius: 10px;
+	background: #2563eb;
+	color: #ffffff;
+	font-size: 13.5px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.antech-chat-submit:disabled {
+	opacity: 0.6;
+	cursor: not-allowed;
+}
+
+/* --- Toi uu tren dien thoai --- */
+@media (max-width: 600px) {
+	.antech-contact-bar {
+		left: 10px;
+		bottom: 14px;
+		gap: 8px;
+	}
+
+	.antech-contact-btn {
+		padding: 6px;
+	}
+
+	.antech-contact-btn__label {
+		display: none;
+	}
+
+	.antech-chat-root {
+		right: 12px;
+		bottom: 14px;
+	}
+
+	.antech-specs-table th {
+		width: 42%;
+	}
+}

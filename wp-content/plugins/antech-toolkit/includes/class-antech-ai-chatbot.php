@@ -1,0 +1,234 @@
+<?php
+/**
+ * Module Antech AI Assistant (Google Gemini API Proxy qua WordPress REST API).
+ * Bao mat:
+ * - API key duoc luu o server (wp_options), khong bao gio gui xuong trinh duyet.
+ * - Xac thuc X-WP-Nonce de chong CSRF.
+ * - Gioi han tan suat (Rate limit) 15 luot/phut/IP bang WordPress Transients.
+ *
+ * @package Antech_Toolkit
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+class Antech_AI_Chatbot {
+
+	public function __construct() {
+		add_action( 'rest_api_init', array( $this, 'register_rest_routes' ) );
+		add_action( 'wp_enqueue_scripts', array( $this, 'enqueue_scripts' ) );
+		add_action( 'wp_footer', array( $this, 'render_chatbot_widget' ) );
+	}
+
+	/**
+	 * Dang ky endpoint POST /wp-json/antech/v1/chat
+	 */
+	public function register_rest_routes() {
+		register_rest_route(
+			'antech/v1',
+			'/chat',
+			array(
+				'methods'             => 'POST',
+				'callback'            => array( $this, 'handle_chat_request' ),
+				'permission_callback' => array( $this, 'verify_chat_nonce' ),
+				'args'                => array(
+					'message' => array(
+						'required'          => true,
+						'type'              => 'string',
+						'sanitize_callback' => 'sanitize_textarea_field',
+					),
+				),
+			)
+		);
+	}
+
+	/**
+	 * Kiem tra WP Nonce gui tu header X-WP-Nonce.
+	 *
+	 * @param WP_REST_Request $request Yeu cau REST.
+	 * @return bool|WP_Error
+	 */
+	public function verify_chat_nonce( WP_REST_Request $request ) {
+		$nonce = $request->get_header( 'X-WP-Nonce' );
+		if ( ! $nonce || ! wp_verify_nonce( $nonce, 'wp_rest' ) ) {
+			return new WP_Error(
+				'antech_invalid_nonce',
+				'Phiên làm việc hết hạn, vui lòng tải lại trang để tiếp tục trò chuyện.',
+				array( 'status' => 403 )
+			);
+		}
+		return true;
+	}
+
+	/**
+	 * Xu ly cau hoi cua khach hang va goi Google Gemini API tu phia may chu.
+	 *
+	 * @param WP_REST_Request $request Yeu cau REST.
+	 * @return WP_REST_Response
+	 */
+	public function handle_chat_request( WP_REST_Request $request ) {
+		$options = antech_toolkit_get_options();
+
+		if ( empty( $options['enable_ai_chatbot'] ) ) {
+			return new WP_REST_Response( array( 'reply' => 'Trợ lý AI hiện đang tạm tắt.' ), 403 );
+		}
+
+		// Rate limiting: toi da 15 tin nhan / 60 giay moi dia chi IP.
+		$client_ip     = isset( $_SERVER['REMOTE_ADDR'] ) ? sanitize_text_field( wp_unslash( $_SERVER['REMOTE_ADDR'] ) ) : 'unknown';
+		$rate_key      = 'antech_ai_rl_' . md5( $client_ip );
+		$current_count = (int) get_transient( $rate_key );
+
+		if ( $current_count >= 15 ) {
+			return new WP_REST_Response(
+				array( 'reply' => 'Bạn đang gửi quá nhanh. Vui lòng chờ khoảng 1 phút rồi thử lại nhé!' ),
+				429
+			);
+		}
+		set_transient( $rate_key, $current_count + 1, MINUTE_IN_SECONDS );
+
+		$message = trim( (string) $request->get_param( 'message' ) );
+		if ( '' === $message ) {
+			return new WP_REST_Response( array( 'reply' => 'Vui lòng nhập câu hỏi của bạn.' ), 400 );
+		}
+
+		if ( function_exists( 'mb_substr' ) ) {
+			$message = mb_substr( $message, 0, 600 );
+		} else {
+			$message = substr( $message, 0, 600 );
+		}
+
+		$api_key = trim( (string) $options['gemini_api_key'] );
+		if ( '' === $api_key ) {
+			return new WP_REST_Response(
+				array(
+					'reply' => 'Antech AI Assistant đã sẵn sàng nhưng quản trị viên chưa nhập Gemini API Key trong WP Admin -> Antech Toolkit.',
+				),
+				200
+			);
+		}
+
+		$model    = ! empty( $options['gemini_model'] ) ? $options['gemini_model'] : 'gemini-2.5-flash';
+		$endpoint = sprintf(
+			'https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent',
+			rawurlencode( $model )
+		);
+
+		$payload = array(
+			'systemInstruction' => array(
+				'parts' => array(
+					array( 'text' => (string) $options['bot_system_prompt'] ),
+				),
+			),
+			'contents'          => array(
+				array(
+					'role'  => 'user',
+					'parts' => array(
+						array( 'text' => $message ),
+					),
+				),
+			),
+			'generationConfig'  => array(
+				'temperature'     => 0.6,
+				'maxOutputTokens' => 450,
+			),
+		);
+
+		$response = wp_remote_post(
+			$endpoint,
+			array(
+				'timeout' => 20,
+				'headers' => array(
+					'Content-Type'   => 'application/json; charset=utf-8',
+					'x-goog-api-key' => $api_key,
+				),
+				'body'    => wp_json_encode( $payload ),
+			)
+		);
+
+		if ( is_wp_error( $response ) ) {
+			return new WP_REST_Response(
+				array( 'reply' => 'Không thể kết nối tới máy chủ AI lúc này. Vui lòng thử lại sau hoặc nhắn Zalo Antech!' ),
+				502
+			);
+		}
+
+		$status_code = wp_remote_retrieve_response_code( $response );
+		$body        = json_decode( wp_remote_retrieve_body( $response ), true );
+
+		if ( 200 !== $status_code || empty( $body['candidates'][0]['content']['parts'][0]['text'] ) ) {
+			return new WP_REST_Response(
+				array( 'reply' => 'Trợ lý AI đang bận hoặc API Key hết hạn mức. Bạn có thể liên hệ trực tiếp qua nút Zalo/Facebook nhé!' ),
+				200
+			);
+		}
+
+		$reply = trim( (string) $body['candidates'][0]['content']['parts'][0]['text'] );
+
+		return new WP_REST_Response( array( 'reply' => $reply ), 200 );
+	}
+
+	/**
+	 * Nap script vanilla JS sieu nhe cho khung chat (khong truyen API key xuong client).
+	 */
+	public function enqueue_scripts() {
+		$options = antech_toolkit_get_options();
+		if ( empty( $options['enable_ai_chatbot'] ) ) {
+			return;
+		}
+
+		wp_enqueue_script(
+			'antech-chatbot-js',
+			ANTECH_TOOLKIT_URL . 'assets/js/antech-chatbot.js',
+			array(),
+			ANTECH_TOOLKIT_VERSION,
+			true
+		);
+
+		wp_localize_script(
+			'antech-chatbot-js',
+			'AntechChatbotConfig',
+			array(
+				'restUrl' => esc_url_raw( rest_url( 'antech/v1/chat' ) ),
+				'nonce'   => wp_create_nonce( 'wp_rest' ),
+				'botName' => $options['bot_name'],
+				'welcome' => $options['bot_welcome'],
+			)
+		);
+	}
+
+	/**
+	 * Render nut mo va cua so chatbot o goc phai man hinh.
+	 */
+	public function render_chatbot_widget() {
+		$options = antech_toolkit_get_options();
+		if ( empty( $options['enable_ai_chatbot'] ) ) {
+			return;
+		}
+		?>
+		<div class="antech-chat-root" id="antech-chat-root">
+			<button type="button" class="antech-chat-toggle" id="antech-chat-toggle" aria-expanded="false" aria-controls="antech-chat-panel">
+				<span class="antech-chat-toggle__dot" aria-hidden="true"></span>
+				<span>Hỏi AI Antech</span>
+			</button>
+
+			<section class="antech-chat-panel" id="antech-chat-panel" hidden aria-label="Trợ lý AI Antech">
+				<header class="antech-chat-panel__header">
+					<div>
+						<strong class="antech-chat-panel__title"><?php echo esc_html( $options['bot_name'] ); ?></strong>
+						<span class="antech-chat-panel__subtitle">Hỗ trợ tư vấn công nghệ 24/7</span>
+					</div>
+					<button type="button" class="antech-chat-close" id="antech-chat-close" aria-label="Đóng khung chat">&times;</button>
+				</header>
+
+				<div class="antech-chat-messages" id="antech-chat-messages" role="log" aria-live="polite"></div>
+
+				<form class="antech-chat-form" id="antech-chat-form">
+					<input type="text" id="antech-chat-input" class="antech-chat-input" placeholder="Nhập câu hỏi về laptop, phụ kiện..." maxlength="600" autocomplete="off" required />
+					<button type="submit" class="antech-chat-submit" id="antech-chat-submit">Gửi</button>
+				</form>
+			</section>
+		</div>
+		<?php
+	}
+}
