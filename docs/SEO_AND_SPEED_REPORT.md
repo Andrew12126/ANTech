@@ -1,0 +1,83 @@
+# Báo Cáo SEO, Google Indexing & Tối Ưu Tốc Độ (Tiêu chí 3 & 9)
+
+**Người phụ trách chính:** Đỗ Ngọc Thanh Tâm (SEO & 20 bài viết, GSC Indexing) & Nguyễn Văn An (Site Kit, Cache/WebP, PageSpeed)  
+**Website:** [https://vanan.id.vn/](https://vanan.id.vn/)
+
+---
+
+## 1. Vai trò của Sitemap & `robots.txt` (Kiến thức bắt buộc khi Vấn đáp)
+
+### A. XML Sitemap (`https://vanan.id.vn/sitemap_index.xml`)
+- **Định nghĩa:** Bản đồ danh sách tất cả các URL quan trọng (bài viết, sản phẩm, chuyên mục, trang tĩnh) cùng thời điểm cập nhật gần nhất (`lastmod`).
+- **Vai trò:** Giúp Googlebot khám phá nhanh các trang mới/mới cập nhật, đặc biệt quan trọng với tên miền mới như `vanan.id.vn` để **20 bài viết SEO được index kịp trước ngày 23/12**.
+- **Cách tạo:** Tự động sinh bởi plugin mã nguồn mở **Rank Math SEO** và đã gửi (Submit) trực tiếp trong **Google Search Console -> Sitemaps**.
+
+### B. Tệp `robots.txt` (`https://vanan.id.vn/robots.txt`)
+- **Định nghĩa:** Tệp quy tắc đặt ở thư mục gốc website để hướng dẫn công cụ tìm kiếm (bot) khu vực nào được phép thu thập dữ liệu (`Allow`) và khu vực nào nên bỏ qua (`Disallow`).
+- **Vai trò:** Tiết kiệm ngân sách thu thập dữ liệu (Crawl Budget), tránh bot index các trang quản trị/giỏ hàng/thanh toán không có giá trị SEO, đồng thời khai báo đường dẫn Sitemap.
+- **Cấu hình chuẩn áp dụng cho Antech:**
+  ```text
+  User-agent: *
+  Disallow: /wp-admin/
+  Disallow: /cart/
+  Disallow: /checkout/
+  Disallow: /my-account/
+  Allow: /wp-admin/admin-ajax.php
+
+  Sitemap: https://vanan.id.vn/sitemap_index.xml
+  ```
+- **Lưu ý quan trọng khi trả lời vấn đáp:** `robots.txt` **không phải công cụ bảo mật** (chỉ mang tính hướng dẫn cho bot tuân thủ chuẩn) và **không dùng để ẩn trang nhạy cảm** — muốn chặn index triệt để phải dùng thẻ `noindex` hoặc xác thực mật khẩu.
+
+---
+
+## 2. Kế hoạch 20 Bài Viết Chuẩn SEO & Theo Dõi Google Index (Tiêu chí 3 — 1.0đ)
+
+> **Tiêu chuẩn bắt buộc cho cả 20 bài:**
+> 1. Điểm SEO trên **Rank Math ≥ 80/100** (màu xanh lá): có từ khóa chính ở Tiêu đề H1, Meta Description, đoạn mở đầu, ít nhất 1 thẻ H2 và thuộc tính `alt` ảnh.
+> 2. **Đã kiểm chứng thông tin (Fact-check):** Không copy nguyên văn AI viết sai thông số kỹ thuật, giá bán hoặc bịa nguồn.
+> 3. **Hình ảnh hợp lệ:** Ảnh tự chụp hoặc ảnh miễn phí có ghi nguồn cuối bài & trong `docs/LICENSES_AND_CREDITS.md`.
+> 4. **Internal Links:** Mỗi bài có ít nhất 2 liên kết nội bộ tới bài liên quan hoặc sản phẩm Antech.
+> 5. **Google Index:** Kiểm tra bằng lệnh `site:vanan.id.vn/<slug>` và công cụ **URL Inspection** trong Google Search Console.
+
+| STT | Tiêu đề bài viết dự kiến | Chuyên mục | Từ khóa chính | Người viết | Hạn đăng | Điểm Rank Math | Google Index |
+| :-: | :--- | :--- | :--- | :--- | :-: | :-: | :-: |
+| 1 | Hướng dẫn chọn mua laptop cho sinh viên CNTT năm 2026 | Tư vấn mua | laptop sinh viên CNTT | Nguyễn Văn An | 12/12 | .../100 | [ ] |
+| 2 | So sánh switch cơ Red, Brown và Blue: Nên chọn loại nào để gõ code? | Kiến thức phần cứng | so sánh switch bàn phím cơ | Nguyễn Văn An | 12/12 | .../100 | [ ] |
+| 3 | SSD NVMe Gen 4 và Gen 5 khác nhau gì? Có đáng nâng cấp không? | Kiến thức phần cứng | SSD NVMe Gen 4 và Gen 5 | Nguyễn Văn An | 13/12 | .../100 | [ ] |
+| 4 | Chuẩn kết nối USB-C, Thunderbolt 4 và USB4: Giải thích dễ hiểu | Kiến thức phần cứng | Thunderbolt 4 và USB4 | Nguyễn Văn An | 14/12 | .../100 | [ ] |
+| 5 | Hướng dẫn vệ sinh và bảo dưỡng bàn phím cơ đúng cách tại nhà | Thủ thuật công nghệ | vệ sinh bàn phím cơ | Nguyễn Văn An | 15/12 | .../100 | [ ] |
+| 6 | Tại sao lập trình viên nên dùng màn hình rời? Cách chọn độ phân giải chuẩn | Tư vấn mua | màn hình rời cho lập trình viên | Nguyễn Văn An | 16/12 | .../100 | [ ] |
+| 7 | Top 5 bàn phím cơ layout 75% đáng mua nhất cho góc làm việc gọn gàng | Đánh giá sản phẩm | bàn phím cơ layout 75% | Nguyễn Quỳnh Như | 12/12 | .../100 | [ ] |
+| 8 | Đánh giá chi tiết chuột công thái học không dây: Có giúp giảm đau cổ tay? | Đánh giá sản phẩm | chuột công thái học không dây | Nguyễn Quỳnh Như | 13/12 | .../100 | [ ] |
+| 9 | Chọn tai nghe chống ồn chủ động (ANC) cho học tập và làm việc từ xa | Tư vấn mua | tai nghe chống ồn ANC | Nguyễn Quỳnh Như | 13/12 | .../100 | [ ] |
+| 10 | Cách chọn Hub chuyển đổi Type-C không bị nóng và sụt nguồn | Tư vấn mua | hub chuyển đổi Type-C | Nguyễn Quỳnh Như | 14/12 | .../100 | [ ] |
+| 11 | Setup góc học tập tối giản (Minimalist Desk) dưới 3 triệu đồng cho sinh viên | Góc Setup | setup góc học tập tối giản | Nguyễn Quỳnh Như | 15/12 | .../100 | [ ] |
+| 12 | So sánh sạc nhanh GaN 65W và 100W: Loại nào phù hợp với laptop? | Đánh giá sản phẩm | sạc nhanh GaN 65W và 100W | Nguyễn Quỳnh Như | 16/12 | .../100 | [ ] |
+| 13 | Nên mua đèn treo màn hình (Lightbar) hay đèn bàn truyền thống? | Góc Setup | đèn treo màn hình lightbar | Nguyễn Quỳnh Như | 17/12 | .../100 | [ ] |
+| 14 | 10 phím tắt Windows 11 giúp sinh viên làm việc nhanh gấp đôi | Thủ thuật công nghệ | phím tắt Windows 11 | Đỗ Ngọc Thanh Tâm | 12/12 | .../100 | [ ] |
+| 15 | Cách kiểm tra pin laptop và mẹo kéo dài tuổi thọ pin chuẩn kỹ thuật | Thủ thuật công nghệ | cách kiểm tra pin laptop | Đỗ Ngọc Thanh Tâm | 13/12 | .../100 | [ ] |
+| 16 | RAM 16GB có còn đủ dùng năm 2026 hay cần nâng cấp lên 32GB? | Kiến thức phần cứng | RAM 16GB hay 32GB | Đỗ Ngọc Thanh Tâm | 14/12 | .../100 | [ ] |
+| 17 | Hướng dẫn tối ưu tốc độ mạng Wi-Fi 6 tại phòng trọ và ký túc xá | Thủ thuật công nghệ | tối ưu mạng Wi-Fi 6 | Đỗ Ngọc Thanh Tâm | 15/12 | .../100 | [ ] |
+| 18 | Màn hình tần số quét 60Hz, 120Hz và 144Hz: Khác biệt thực tế khi sử dụng | Kiến thức phần cứng | màn hình 60Hz 120Hz 144Hz | Đỗ Ngọc Thanh Tâm | 16/12 | .../100 | [ ] |
+| 19 | Hướng dẫn sao lưu dữ liệu học tập an toàn theo quy tắc 3-2-1 | Thủ thuật công nghệ | quy tắc sao lưu 3-2-1 | Đỗ Ngọc Thanh Tâm | 16/12 | .../100 | [ ] |
+| 20 | Công nghệ AI trên laptop hiện đại (NPU) giúp ích gì cho sinh viên? | Tin tức công nghệ | laptop AI NPU cho sinh viên | Đỗ Ngọc Thanh Tâm | 17/12 | .../100 | [ ] |
+
+---
+
+## 3. Tối Ưu Tốc Độ & Báo Cáo PageSpeed Insights (Tiêu chí 9 — 0.5đ)
+
+- **Yêu cầu Rubric:** PageSpeed trên **điện thoại (Mobile) ≥ 50 điểm**.
+- **Mục tiêu của nhóm Antech:** Mobile **≥ 75–85 điểm**, Desktop **≥ 90 điểm**.
+
+### Các kỹ thuật tối ưu tốc độ triển khai
+1. **Parent Theme nhẹ:** Sử dụng **Blocksy** (không dùng Page Builder nặng như Elementor Pro hay theme đa năng cồng kềnh).
+2. **Nén & chuyển đổi ảnh WebP:** Toàn bộ ảnh upload nén < 150KB, chuyển đổi tự động sang WebP qua **Converter for Media** + bật `loading="lazy"`.
+3. **Cache & Minify:** Cấu hình **LiteSpeed Cache** (nếu hosting chạy LiteSpeed) hoặc **WP-Optimize** (nếu Apache/Nginx): bật Page Cache, Browser Cache, Minify CSS/JS, Defer JS không cản trở render.
+4. **Hạn chế Plugin nặng:** Gộp tính năng nút nổi Zalo/FB + Specs + Chatbot AI gọn nhẹ (< 5KB JS) vào 1 plugin tự viết `antech-toolkit` thay vì cài 4–5 plugin rời.
+
+### Bảng đối chiếu kết quả đo thực tế (Cập nhật ngày 20/12)
+
+| Thiết bị | Trước tối ưu (Điểm) | Sau tối ưu (Điểm) | LCP | CLS | TBT | Kết luận |
+| :--- | :-: | :-: | :-: | :-: | :-: | :--- |
+| **Mobile (Điện thoại)** | `...` | `...` *(Mục tiêu ≥ 75)* | `...s` | `...` | `...ms` | Đạt chuẩn (≥ 50) |
+| **Desktop (Máy tính)** | `...` | `...` *(Mục tiêu ≥ 90)* | `...s` | `...` | `...ms` | Tối ưu tốt |
