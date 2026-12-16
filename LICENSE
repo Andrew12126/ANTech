@@ -1,0 +1,21 @@
+SPDX-License-Identifier: GPL-2.0-or-later
+
+Antech OSS WordPress Project (antech-child & antech-toolkit)
+Copyright (C) 2026 Antech OSS Team (Nguyen Van An, Nguyen Quynh Nhu, Do Ngoc Thanh Tam)
+
+This project is open-source software licensed under the GNU General Public License,
+version 2 or (at your option) any later version (GPL-2.0-or-later), ensuring full
+license compatibility with WordPress Core and its ecosystem.
+
+Summary of Permissions, Conditions, and Limitations:
+- Permissions: Commercial use, Modification, Distribution, Private use.
+- Conditions: Disclose source, License and copyright notice, Same license (copyleft), State changes.
+- Limitations: No liability, No warranty.
+
+Full official text of the GNU General Public License v2.0 is published by the Free Software Foundation at:
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+Note on Third-Party Components:
+All third-party themes, plugins, fonts, icons, and images used in the live site (vanan.id.vn)
+remain under their respective open-source or free-to-use licenses as documented in:
+docs/LICENSES_AND_CREDITS.md

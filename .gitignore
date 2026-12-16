@@ -1,0 +1,73 @@
+# ==============================================================================
+# Antech OSS WordPress Project - .gitignore
+# Muc tieu: Bao ve tuyet doi mat khau, API key, wp-config.php va file backup
+# ==============================================================================
+
+# --- Tuyet doi khong dua thong tin nhay cam len GitHub (-1.0 diem neu lo!) ---
+wp-config.php
+wp-config-local.php
+.env
+.env.*
+*.key
+*.pem
+*.crt
+secrets.json
+credentials.json
+
+# --- Database dumps & Backup archives ---
+*.sql
+*.sql.gz
+*.wpress
+*.bak
+*.backup
+wp-content/updraft/
+wp-content/ai1wm-backups/
+wp-content/backups/
+wp-content/backup-*/
+
+# --- WordPress Core & thu muc sinh tu dong tren hosting ---
+/wp-admin/
+/wp-includes/
+/wp-*.php
+/xmlrpc.php
+/index.php
+/license.txt
+/readme.html
+.htaccess
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+wp-content/wflogs/
+wp-content/debug.log
+wp-content/advanced-cache.php
+wp-content/object-cache.php
+wp-content/db.php
+
+# --- Chi theo doi child theme va custom plugin cua nhom ---
+wp-content/themes/*
+!wp-content/themes/antech-child/
+wp-content/plugins/*
+!wp-content/plugins/antech-toolkit/
+
+# --- Build artifacts & archives ---
+/dist/
+*.zip
+*.tar.gz
+*.log
+
+# --- Local reference & binary tracker files (manage on Google Sheets to avoid binary merge conflicts) ---
+*.xlsx
+Rubric-OSS-40%.pdf
+
+# --- OS & IDE files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+node_modules/
+vendor/
+__pycache__/
+*.pyc
