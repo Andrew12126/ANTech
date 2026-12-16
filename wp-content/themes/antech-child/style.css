@@ -1,0 +1,180 @@
+/*
+Theme Name:   Antech Child
+Theme URI:    https://vanan.id.vn/
+Description:  Child theme chuyen biet cho website cong nghe Antech (vanan.id.vn), ke thua tu Parent Theme Blocksy. Toi uu giao dien responsive, WooCommerce hooks va bai viet lien quan chuan SEO.
+Author:       Antech OSS Team (Nguyen Van An, Nguyen Quynh Nhu, Do Ngoc Thanh Tam)
+Author URI:   https://vanan.id.vn/
+Template:     blocksy
+Version:      1.0.0
+License:      GNU General Public License v2 or later
+License URI:  https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+Text Domain:  antech-child
+*/
+
+:root {
+	--antech-navy: #0f172a;
+	--antech-primary: #2563eb;
+	--antech-primary-hover: #1d4ed8;
+	--antech-accent: #06b6d4;
+	--antech-surface: #f8fafc;
+	--antech-card: #ffffff;
+	--antech-border: #e2e8f0;
+	--antech-text: #1e293b;
+	--antech-muted: #64748b;
+	--antech-success: #10b981;
+	--antech-danger: #ef4444;
+	--antech-radius: 12px;
+	--antech-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+}
+
+/* --- Toi uu the san pham & nhan giam gia % WooCommerce --- */
+.woocommerce ul.products li.product {
+	background: var(--antech-card);
+	border: 1px solid var(--antech-border);
+	border-radius: var(--antech-radius);
+	padding: 14px;
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.woocommerce ul.products li.product:hover {
+	transform: translateY(-3px);
+	box-shadow: var(--antech-shadow);
+}
+
+.antech-sale-badge {
+	display: inline-block;
+	background: linear-gradient(135deg, var(--antech-danger), #f97316);
+	color: #ffffff;
+	font-weight: 700;
+	font-size: 0.78rem;
+	line-height: 1;
+	padding: 6px 10px;
+	border-radius: 999px;
+	letter-spacing: 0.02em;
+	box-shadow: 0 2px 8px rgba(239, 68, 68, 0.3);
+}
+
+/* --- Khung cam ket bao hanh Antech tren trang chi tiet san pham --- */
+.antech-warranty-box {
+	margin-top: 20px;
+	padding: 16px 18px;
+	background: var(--antech-surface);
+	border: 1px solid var(--antech-border);
+	border-left: 4px solid var(--antech-primary);
+	border-radius: var(--antech-radius);
+}
+
+.antech-warranty-box__title {
+	margin: 0 0 10px 0;
+	font-size: 0.95rem;
+	font-weight: 700;
+	color: var(--antech-navy);
+}
+
+.antech-warranty-box__list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	display: grid;
+	gap: 6px;
+	font-size: 0.88rem;
+	color: var(--antech-text);
+}
+
+.antech-warranty-box__list li {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.antech-warranty-box__check {
+	color: var(--antech-success);
+	font-weight: 700;
+}
+
+/* --- Khoi bai viet lien quan (Related Posts) cuoi bai Blog SEO --- */
+.antech-related-posts {
+	margin-top: 40px;
+	padding-top: 28px;
+	border-top: 2px solid var(--antech-border);
+}
+
+.antech-related-posts__heading {
+	margin: 0 0 18px 0;
+	font-size: 1.3rem;
+	font-weight: 700;
+	color: var(--antech-navy);
+}
+
+.antech-related-posts__grid {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 18px;
+}
+
+.antech-related-card {
+	display: flex;
+	flex-direction: column;
+	background: var(--antech-card);
+	border: 1px solid var(--antech-border);
+	border-radius: var(--antech-radius);
+	overflow: hidden;
+	text-decoration: none;
+	transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.antech-related-card:hover {
+	transform: translateY(-3px);
+	border-color: var(--antech-primary);
+	box-shadow: var(--antech-shadow);
+}
+
+.antech-related-card__thumb {
+	aspect-ratio: 16 / 10;
+	overflow: hidden;
+	background: var(--antech-surface);
+}
+
+.antech-related-card__thumb img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+}
+
+.antech-related-card__body {
+	padding: 14px;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.antech-related-card__meta {
+	font-size: 0.78rem;
+	color: var(--antech-muted);
+}
+
+.antech-related-card__title {
+	margin: 0;
+	font-size: 0.96rem;
+	line-height: 1.4;
+	font-weight: 600;
+	color: var(--antech-navy);
+}
+
+/* --- Responsive toi uu cho man hinh dien thoai & tablet --- */
+@media (max-width: 900px) {
+	.antech-related-posts__grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+}
+
+@media (max-width: 600px) {
+	.antech-related-posts__grid {
+		grid-template-columns: 1fr;
+	}
+
+	.antech-warranty-box {
+		padding: 14px;
+	}
+}
