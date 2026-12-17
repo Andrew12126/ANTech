@@ -1,55 +1,59 @@
 # Kế Hoạch & Hướng Dẫn Công Việc Tối Nay (17/12) — Nhóm Trưởng (Nguyễn Văn An)
 
-- **Ngày thực hiện:** Tối Thứ Năm, `17/12` (Mốc chốt nội dung để kịp Google Index trước ngày báo cáo `23/12`)
+- **Thời điểm cập nhật:** `17:00 ngày 17/12` (Còn 5,5 ngày tới buổi báo cáo `23/12`)
 - **Website:** [https://vanan.id.vn/](https://vanan.id.vn/)
-- **GitHub Repo:** [https://github.com/Andrew12126/ANTech](https://github.com/Andrew12126/ANTech)
-- **Tài liệu đi kèm cho 2 thành viên:** [TEAMMATE_GUIDE_NHU_TAM.md](TEAMMATE_GUIDE_NHU_TAM.md)
+- **GitHub Repo:** [https://github.com/Andrew12126/ANTech](https://github.com/Andrew12126/ANTech) *(đã mời Như & Tâm vào Collaborators)*
+- **Tài liệu hướng dẫn cho 2 thành viên:** [TEAMMATE_GUIDE_NHU_TAM.md](TEAMMATE_GUIDE_NHU_TAM.md)
 
 ---
 
-## Tổng quan mục tiêu cuối buổi tối 17/12
+## 1. Đánh giá hiện trạng dự án tại 17:00 ngày 17/12 (~40% tổng tiến độ)
 
-Kết thúc tối nay, cả nhóm cần đạt được 4 cột mốc sau để sang ngày 18–22/12 làm phần Bảo mật, Backup/Restore, Tốc độ và Slide cực kỳ nhàn:
-1. Chatbot **Antech AI Assistant** + nút **Zalo/Facebook** hoạt động thật với dữ liệu liên hệ & Gemini API Key của nhóm.
-2. Như và Tâm có đủ quyền **WP Admin + GitHub Collaborator + Google Sheets** và nắm rõ danh sách việc tối nay.
-3. Giao diện Mobile Hero Banner, trang **Liên hệ**, và **≥ 2 thanh toán thử + Mã giảm giá WooCommerce** hoàn chỉnh.
-4. Xuất bản xong **tối thiểu 15–20/20 bài viết chuẩn SEO** (Rank Math ≥ 80/100) và **bấm Request Indexing trên Google Search Console** cho toàn bộ các bài đã đăng.
-
----
-
-## Lịch trình chi tiết theo thứ tự ưu tiên cho Nguyễn Văn An (Tối 17/12)
-
-### Việc 1 (15 phút) — Bàn giao quyền & phát động công việc cho Như và Tâm
-*Làm ngay đầu buổi tối để 2 bạn có tài khoản làm song song với bạn.*
-
-1. **Tài khoản WordPress (`https://vanan.id.vn/wp-admin/`):**
-   * Kiểm tra tài khoản cho **Đỗ Ngọc Thanh Tâm** đã tạo chưa (`Thành viên -> Thêm thành viên mới`, vai trò **Quản lý / Administrator**, mật khẩu mạnh ≥ 16 ký tự từ nút *Tạo mật khẩu*).
-   * Gửi riêng tin nhắn tài khoản + mật khẩu WP Admin cho từng bạn (tuyệt đối không ghi mật khẩu vào file hay đẩy lên GitHub).
-2. **Mời vào GitHub Repo (`Andrew12126/ANTech`):**
-   * Vào GitHub Repo -> **Settings -> Collaborators -> Add people** -> thêm tài khoản GitHub của **Nguyễn Quỳnh Như** và **Đỗ Ngọc Thanh Tâm**.
-3. **Mở bảng tiến độ Google Sheets:**
-   * Tải file `Antech_OSS_TienDo_PhanCong_09-23_12.xlsx` lên Google Drive -> chuột phải chọn **Mở bằng Google Trang tính (Google Sheets)** -> bấm **Chia sẻ (Share)** quyền *Người chỉnh sửa* cho Như và Tâm.
-4. **Gửi file hướng dẫn cho 2 bạn:**
-   * Gửi link file `docs/TEAMMATE_GUIDE_NHU_TAM.md` trên GitHub để Như và Tâm làm theo từng bước.
+- **Đã hoàn thành tốt (~70% hạ tầng):** Tên miền `vanan.id.vn` chạy HTTPS, đã tắt Coming Soon, nối xong Site Kit (Search Console + GA4), bật Rank Math SEO (`sitemap_index.xml` & `robots.txt` HTTP 200), kích hoạt `antech-child` (Astra) + `antech-toolkit` (0 lỗi JS), thêm mục `TIN TỨC` (`/tin-tuc/`) lên Menu chính, đã có 6 sản phẩm Laptop thật và đã mời Như + Tâm vào GitHub.
+- **Điểm nghẽn cần xử lý ngay tối nay:**
+  1. `post-sitemap.xml` mới có **1 bài mặc định** (`chao-moi-nguoi`), chưa có 20 bài SEO thật và `site:vanan.id.vn` chưa có kết quả index.
+  2. Ảnh nền **Mobile Hero Banner** (`Cyber deal!`) vẫn còn ảnh người đeo kính râm của mẫu Astra gốc *(Nguyễn Văn An trực tiếp sửa tối nay)*.
+  3. Link nút nổi **Zalo** (`https://zalo.me/`) & **Facebook** (`https://m.me/`) vẫn đang là link mặc định trống.
+  4. Trang `/tin-tuc/` chưa có ô Tìm kiếm và trang `/about/` còn 6 ảnh mẫu `team1..team6` của Astra *(Nguyễn Quỳnh Như xử lý tối nay)*.
+  5. GitHub mới chỉ có commit của Nguyễn Văn An -> Như và Tâm cần đẩy commit đợt đầu ngay tối nay.
 
 ---
 
-### Việc 2 (10 phút) — Hoàn thiện cấu hình Plugin `Antech Toolkit` & Nộp Sitemap
-1. **Kiểm tra nộp Sitemap lên Google Search Console (nếu chưa nộp ban chiều):**
-   * Mở [Google Search Console](https://search.google.com/search-console) (tài khoản `nguyenvanan722006@gmail.com`) -> chọn tài sản `https://vanan.id.vn/` -> menu **Sơ đồ trang web (Sitemaps)** -> gõ `sitemap_index.xml` -> bấm **Gửi (Submit)** -> xác nhận hiện trạng thái **Thành công**.
-2. **Cấu hình nút Zalo/FB & Gemini AI Chatbot:**
+## 2. Thứ tự công việc bắt buộc của Nguyễn Văn An tối nay (17/12)
+
+### Việc 1 (10 phút) — Kiểm tra quyền truy cập & bàn giao file hướng dẫn
+1. **Kiểm tra tài khoản WP Admin cho Tâm:** Đảm bảo cả Như và Tâm đều đã có tài khoản `Quản lý (Administrator)` mật khẩu mạnh ≥ 16 ký tự và đăng nhập được vào `https://vanan.id.vn/wp-admin/`.
+2. **Chia sẻ bảng tiến độ Google Sheets:** Tải `Antech_OSS_TienDo_PhanCong_09-23_12.xlsx` lên Google Drive -> chuột phải **Mở bằng Google Trang tính** -> chia sẻ quyền *Người chỉnh sửa* cho Như và Tâm.
+3. **Gửi file PDF hướng dẫn riêng:** Gửi riêng file PDF của Như và file PDF của Tâm trên Zalo (đã xuất sẵn trong `d:\OSS\dist\`). *(GitHub đã mời xong — nhắc 2 bạn mở email bấm Accept invitation.)*
+
+---
+
+### Việc 2 (15 phút) — Sửa Mobile Hero Banner `Cyber deal!` cho khớp với bản Desktop
+*Vấn đề:* Trên máy tính banner hiển thị 6 laptop tối rất đẹp, nhưng ở kích thước điện thoại (`390px`) góc dưới phải vẫn hiện ảnh cô gái đeo kính râm của mẫu cũ.
+
+**Các bước sửa nhanh (5 phút):**
+1. Vào `WP Admin -> Trang -> Tất cả trang -> Home (Trang chủ) -> Sửa`.
+2. Bấm chọn khối **Container** bọc ngoài dòng tiêu đề `Cyber deal!`.
+3. Ở thanh công cụ hoặc cột bên phải của **Spectra Blocks**, bấm chuyển sang biểu tượng **Điện thoại (Mobile)**.
+4. Vào mục **Kiểu (Style) -> Nền (Background)**:
+   * Xóa ảnh nền cũ (ảnh cô gái đeo kính) trên chế độ Mobile.
+   * Chọn lại **đúng ảnh 6 chiếc laptop tối** đang dùng ở Desktop (hoặc đặt nền màu tối `#0f172a` với vị trí ảnh căn giữa `Center Center`, kích thước `Cover`).
+5. Bấm **Cập nhật (Update)**, sau đó mở `https://vanan.id.vn/` trên điện thoại (hoặc bấm `F12` chuyển sang chế độ Mobile `390x844`) kiểm tra lại chữ `Cyber deal!` đọc rõ, hết ảnh cũ và không tràn ngang.
+
+---
+
+### Việc 3 (10 phút) — Hoàn thiện `Antech Toolkit`, Nộp Sitemap & Dọn bài mặc định
+1. **Cập nhật link thật & Gemini API Key:**
    * Vào `WP Admin -> Antech Toolkit`.
-   * Điền **Link Zalo** thật (`https://zalo.me/...`), **Link Facebook Messenger** thật (`https://m.me/...`), **Số Hotline**.
-   * Tạo/copy API Key miễn phí từ [Google AI Studio](https://aistudio.google.com/apikey) dán vào ô **Google Gemini API Key** -> bấm **Lưu cấu hình Antech Toolkit**.
-   * Mở trang chủ `https://vanan.id.vn/` bằng tab ẩn danh -> bấm nút **Hỏi AI Antech** ở góc phải, hỏi thử: *"Gợi ý giúp mình 1 mẫu laptop gaming giá tốt trên Antech"* để kiểm tra AI trả lời mượt mà.
-3. **Dọn gọn WP Admin:**
-   * Kiểm tra trong `Plugin -> Plugin đã cài đặt`: chắc chắn **Yoast SEO** đã được xóa hoàn toàn để không xung đột với Rank Math SEO.
-   * Vào `Bài viết -> Tất cả bài viết`: xóa (chuyển vào Thùng rác) bài mẫu mặc định **`Chào mọi người!`** (`chao-moi-nguoi`).
+   * Thay link mặc định bằng **Link Zalo thật** (`https://zalo.me/09xxxxxxxx`), **Link Facebook/Messenger thật**, **Số Hotline**.
+   * Lấy **Gemini API Key** miễn phí tại [Google AI Studio](https://aistudio.google.com/apikey), dán vào ô **Google Gemini API Key** -> bấm **Lưu cấu hình Antech Toolkit**.
+   * Mở tab ẩn danh vào `https://vanan.id.vn/` -> bấm nút **Hỏi AI Antech** góc phải hỏi thử 1 câu về laptop để xác nhận chatbot phản hồi thật (không lỗi).
+2. **Xác nhận đã nộp Sitemap trên Google Search Console:** Mở [Google Search Console](https://search.google.com/search-console) -> **Sơ đồ trang web (Sitemaps)** -> nộp `sitemap_index.xml` nếu chưa nộp.
+3. **Dọn bài viết mặc định:** Vào `Bài viết -> Tất cả bài viết` -> chuyển bài **`Chào mọi người!`** (`chao-moi-nguoi`) vào Thùng rác.
 
 ---
 
-### Việc 3 (60 – 90 phút) — Viết & đăng 6 bài chuẩn SEO phần của An (#01 – #06)
-*Làm theo đúng bảng `KeHoach_20Bai_SEO` để đồng bộ với Như và Tâm:*
+### Việc 4 (60 – 90 phút) — Viết & đăng 6 bài chuẩn SEO phần của An (#01 – #06)
 
 | STT | Tiêu đề bài viết | Danh mục | Từ khóa chính (Focus Keyword) |
 | :-: | :--- | :--- | :--- |
@@ -60,16 +64,14 @@ Kết thúc tối nay, cả nhóm cần đạt được 4 cột mốc sau để 
 | 5 | Hướng dẫn vệ sinh và bảo dưỡng bàn phím cơ đúng cách tại nhà | Thủ thuật công nghệ | `vệ sinh bàn phím cơ` |
 | 6 | Tại sao lập trình viên nên dùng màn hình rời? Cách chọn độ phân giải chuẩn | Tư vấn mua | `màn hình rời cho lập trình viên` |
 
-**Tiêu chuẩn bắt buộc cho mỗi bài (Tiêu chí 3 & 10):**
-* Điểm **Rank Math ≥ 80/100** (màu xanh lá): từ khóa chính nằm ở Tiêu đề, URL, Meta Description, đoạn mở đầu, thẻ H2 và thuộc tính `alt` của ảnh.
-* **Fact-check kỹ thông số:** Không để nguyên văn AI viết sai thông số kỹ thuật (ví dụ tốc độ đọc/ghi SSD Gen 4 vs Gen 5, băng thông Thunderbolt 4 = 40Gbps, thông số RAM/CPU thực tế). **Mỗi lần phát hiện AI sai/thiếu gì -> ghi ngay lại 1 đoạn vào file `docs/AI_USAGE_LOGS/ai-log-nguyen-van-an.md` để lấy 0.5đ Tiêu chí 10.**
-* **Ảnh đại diện + nguồn ảnh:** Mỗi bài có ảnh đại diện + ít nhất 1 ảnh minh họa (Unsplash/Pexels hoặc tự chụp), ghi nguồn dưới cuối bài.
-* **Liên kết nội bộ + Shortcode:** Chèn ít nhất 1–2 link trỏ tới sản phẩm laptop đang bán trên `vanan.id.vn` (ví dụ Asus Zenbook 14 OLED, Lenovo Legion, Acer Go Air...) và dùng `[antech_specs]...[/antech_specs]` trong các bài so sánh phần cứng.
-* **Gửi link cho Tâm (hoặc tự bấm) Request Indexing** trên Google Search Console ngay sau khi bấm Đăng.
+**Checklist bắt buộc cho mỗi bài:**
+* Điểm **Rank Math ≥ 80/100 (xanh lá)**: Focus Keyword có ở Tiêu đề, URL không dấu, Meta Description, đoạn mở đầu, thẻ H2 và `alt` ảnh.
+* **Fact-check thông số kỹ thuật** (không để nguyên văn AI viết sai/bịa); ghi nhận lỗi AI đã sửa vào `docs/AI_USAGE_LOGS/ai-log-nguyen-van-an.md`.
+* Có **Ảnh đại diện** + ít nhất 1 ảnh minh họa hợp lệ (tự chụp / Unsplash / Pexels), ghi nguồn ở cuối bài; chèn 1–2 internal link tới sản phẩm laptop của Antech và dùng `[antech_specs]...[/antech_specs]` ở các bài so sánh.
+* Gửi link bài đã đăng cho Tâm (hoặc tự dán vào Search Console) để bấm **Request Indexing** ngay.
 
 ---
 
-### Việc 4 (15 phút cuối buổi) — Kiểm tra chéo, Review Pull Request & Chốt ngày
-1. Kiểm tra lại cùng Như phần **Giao diện Mobile Banner** và **WooCommerce (≥ 2 thanh toán thử + Coupon)**.
-2. Vào GitHub `https://github.com/Andrew12126/ANTech` -> kiểm tra và bấm **Merge Pull Request** cho các commit tối nay của Như (`docs/LICENSES_AND_CREDITS.md`) và Tâm (`docs/SEO_AND_SPEED_REPORT.md`), xác nhận **không lộ bất kỳ mật khẩu hay API Key nào**.
-3. Chốt trên Google Sheets xem đã đạt tối thiểu bao nhiêu/20 bài để sáng **18/12** hoàn tất 100% số bài còn lại.
+### Việc 5 (15 phút cuối buổi) — Review & Merge Pull Request trên GitHub
+1. Vào `https://github.com/Andrew12126/ANTech` kiểm tra và duyệt **Pull Request** của Như (`feat/nhu-1712`) và Tâm (`feat/tam-1712`), chắc chắn không lộ mật khẩu/API key trước khi bấm **Merge**.
+2. Kiểm tra lại `https://vanan.id.vn/post-sitemap.xml` xác nhận toàn bộ các bài SEO tối nay đã xuất hiện đầy đủ.
