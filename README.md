@@ -31,6 +31,8 @@ Repository áp dụng mô hình **WordPress Agency Best Practice**: chỉ quản
 │   └── plugins/
 │       └── antech-toolkit/            # Custom Plugin: Zalo/FB + Specs Shortcode + Gemini AI Chatbot (TC 2, TC 4 & Điểm cộng)
 └── docs/
+    ├── ACTION_PLAN_TONIGHT_17-12.md   # Kế hoạch công việc tối 17/12 cho Nhóm trưởng
+    ├── TEAMMATE_GUIDE_NHU_TAM.md      # Hướng dẫn chi tiết tối 17/12 cho Như & Tâm
     ├── WORDPRESS_DEPLOYMENT_GUIDE.md  # Hướng dẫn cài đặt & vận hành lên vanan.id.vn
     ├── LICENSES_AND_CREDITS.md        # Bảng kê Theme, Plugin, Ảnh, Font kèm giấy phép (TC 7)
     ├── SECURITY_AND_BACKUP.md         # Checklist bảo mật & biên bản test Restore (TC 8)
