@@ -13,7 +13,7 @@ Nhóm Antech thực hiện **CẢ HAI** hạng mục điểm cộng:
 
 ### Bước 1: Chọn dự án phù hợp trên GitHub
 Tìm dự án mã nguồn mở có nhãn `good first issue`, `documentation`, `translation` hoặc `typo` thuộc các nhóm:
-- Tài liệu WordPress / WooCommerce / Blocksy / Rank Math docs.
+- Tài liệu WordPress / WooCommerce / Astra / Rank Math docs.
 - Các dự án học tập, danh sách tài nguyên (awesome-lists), hoặc thư viện Việt hóa / tài liệu tiếng Việt mở.
 - Công cụ CLI/Web mã nguồn mở có lỗi nhỏ về tài liệu hướng dẫn cài đặt, liên kết hỏng (broken links), hoặc bug CSS/JS nhỏ.
 

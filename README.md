@@ -11,7 +11,7 @@ Dự án website WordPress thương hiệu **Antech** triển khai tại tên mi
 | STT | Họ và tên | Vai trò | Phần phụ trách chính (Vấn đáp) |
 | :-: | :--- | :--- | :--- |
 | 1 | **Nguyễn Văn An** *(Leader)* | Tech Lead, DevOps & Plugin AI | Tên miền `vanan.id.vn`, DNS/HTTPS, quản trị GitHub/PR, Custom Plugin `antech-toolkit` (bao gồm Gemini AI Chatbot), Site Kit (GSC + GA4), Bảo mật & Backup/Restore, PageSpeed, Pull Request OSS, 6 bài SEO. |
-| 2 | **Nguyễn Quỳnh Như** | UI/UX Lead, Child Theme & E-commerce | Hệ thống nhận diện Antech, Blocksy + Child Theme `antech-child` (Responsive, WooCommerce hooks), cấu hình WooCommerce (sản phẩm, giỏ hàng, ≥2 thanh toán thử, mã giảm giá), Form liên hệ, Zalo/Facebook, Bảng giấy phép & ghi nguồn, 7 bài SEO. |
+| 2 | **Nguyễn Quỳnh Như** | UI/UX Lead, Child Theme & E-commerce | Hệ thống nhận diện Antech, Astra + Child Theme `antech-child` (Responsive, WooCommerce hooks), cấu hình WooCommerce (sản phẩm, giỏ hàng, ≥2 thanh toán thử, mã giảm giá), Form liên hệ (SureForms), Zalo/Facebook, Bảng giấy phép & ghi nguồn, 7 bài SEO. |
 | 3 | **Đỗ Ngọc Thanh Tâm** | SEO & Content Lead, QA & Presentation | Kế hoạch & kiểm duyệt 20 bài SEO (Fact-check, nguồn ảnh), Rank Math SEO (`sitemap_index.xml`, `robots.txt`), Google Search Console Indexing 20/20 bài, kiểm thử QA & PageSpeed, Slide báo cáo & luyện tập Vấn đáp / Thao tác 10 phút, 7 bài SEO. |
 
 ---
@@ -27,7 +27,7 @@ Repository áp dụng mô hình **WordPress Agency Best Practice**: chỉ quản
 ├── .gitignore                         # Chặn wp-config.php, .env, *.sql, backups, secrets
 ├── wp-content/
 │   ├── themes/
-│   │   └── antech-child/              # Child Theme tùy biến từ Blocksy (TC 1 & TC 4)
+│   │   └── antech-child/              # Child Theme tùy biến từ Astra (TC 1 & TC 4)
 │   └── plugins/
 │       └── antech-toolkit/            # Custom Plugin: Zalo/FB + Specs Shortcode + Gemini AI Chatbot (TC 2, TC 4 & Điểm cộng)
 └── docs/
@@ -47,7 +47,7 @@ Repository áp dụng mô hình **WordPress Agency Best Practice**: chỉ quản
 
 ## 3. Cài đặt nhanh lên WordPress (`vanan.id.vn`)
 
-1. Cài đặt và kích hoạt Parent Theme **Blocksy** miễn phí từ WordPress.org (`Giao diện -> Thêm mới -> Blocksy`).
+1. Cài đặt và kích hoạt Parent Theme **Astra** miễn phí từ WordPress.org (`Giao diện -> Thêm mới -> Astra`).
 2. Nén thư mục `wp-content/themes/antech-child/` thành `antech-child.zip`, tải lên `Giao diện -> Thêm mới -> Tải giao diện lên` và nhấn **Kích hoạt**.
 3. Nén thư mục `wp-content/plugins/antech-toolkit/` thành `antech-toolkit.zip`, tải lên `Plugin -> Cài mới -> Tải plugin lên` và nhấn **Kích hoạt**.
 4. Truy cập `WP Admin -> Antech Toolkit` để cấu hình:
@@ -61,8 +61,8 @@ Repository áp dụng mô hình **WordPress Agency Best Practice**: chỉ quản
 
 | STT | Tiêu chí | Điểm | Giải pháp của nhóm Antech | Tài liệu / Minh chứng |
 | :-: | :--- | :-: | :--- | :--- |
-| 1 | Giao diện & đáp ứng | 0.5 | Blocksy + `antech-child`, menu rõ ràng, responsive Mobile/Desktop | `wp-content/themes/antech-child/` |
-| 2 | Chức năng theo chủ đề | 1.0 | WooCommerce (sản phẩm, giỏ hàng, ≥2 thanh toán thử, mã giảm giá) + Blog (chuyên mục, tìm kiếm, bài liên quan) + Contact Form 7 + Zalo/FB | `antech-child` & `antech-toolkit` |
+| 1 | Giao diện & đáp ứng | 0.5 | Astra + `antech-child`, menu rõ ràng, responsive Mobile/Desktop | `wp-content/themes/antech-child/` |
+| 2 | Chức năng theo chủ đề | 1.0 | WooCommerce (sản phẩm, giỏ hàng, ≥2 thanh toán thử, mã giảm giá) + Blog (chuyên mục, tìm kiếm, bài liên quan) + SureForms + Zalo/FB | `antech-child` & `antech-toolkit` |
 | 3 | Nội dung (20 bài SEO & Index) | 1.0 | 20 bài SEO công nghệ đã fact-check, ảnh có nguồn, 100% index Google | `docs/SEO_AND_SPEED_REPORT.md` |
 | 4 | Theme/Plugin tùy biến + GSC/GA4 | 1.0 | Tự code `antech-child` + `antech-toolkit`; kết nối Site Kit (GSC + GA4) | `wp-content/` & Site Kit Dashboard |
 | 5 | Tên miền & HTTPS | 0.5 | Tên miền riêng `vanan.id.vn` chạy HTTPS khóa xanh, force SSL | `https://vanan.id.vn/` |

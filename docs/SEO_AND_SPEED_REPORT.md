@@ -70,7 +70,7 @@
 - **Mục tiêu của nhóm Antech:** Mobile **≥ 75–85 điểm**, Desktop **≥ 90 điểm**.
 
 ### Các kỹ thuật tối ưu tốc độ triển khai
-1. **Parent Theme nhẹ:** Sử dụng **Blocksy** (không dùng Page Builder nặng như Elementor Pro hay theme đa năng cồng kềnh).
+1. **Parent Theme nhẹ:** Sử dụng **Astra** (tối ưu sẵn với Spectra Blocks, không dùng Page Builder nặng cồng kềnh).
 2. **Nén & chuyển đổi ảnh WebP:** Toàn bộ ảnh upload nén < 150KB, chuyển đổi tự động sang WebP qua **Converter for Media** + bật `loading="lazy"`.
 3. **Cache & Minify:** Cấu hình **LiteSpeed Cache** (nếu hosting chạy LiteSpeed) hoặc **WP-Optimize** (nếu Apache/Nginx): bật Page Cache, Browser Cache, Minify CSS/JS, Defer JS không cản trở render.
 4. **Hạn chế Plugin nặng:** Gộp tính năng nút nổi Zalo/FB + Specs + Chatbot AI gọn nhẹ (< 5KB JS) vào 1 plugin tự viết `antech-toolkit` thay vì cài 4–5 plugin rời.

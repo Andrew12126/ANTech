@@ -7,7 +7,7 @@
 ## Phần 1: Ngân Hàng Câu Hỏi Lý Thuyết OSS Bắt Buộc Nắm Vững (Tiêu chí 11 — 1.5đ)
 
 ### 1. Giấy phép Mã nguồn mở (Open Source Licenses)
-- **GPL (GNU General Public License — Copyleft):** WordPress Core, Blocksy, WooCommerce, `antech-child`, `antech-toolkit` dùng GPLv2+/GPLv3. Điểm mấu chốt: được quyền dùng thương mại, sửa đổi, phân phối, **nhưng nếu phân phối sản phẩm phái sinh thì phải giữ giấy phép tương thích GPL và mở mã nguồn**.
+- **GPL (GNU General Public License — Copyleft):** WordPress Core, Astra, WooCommerce, `antech-child`, `antech-toolkit` dùng GPLv2+/GPLv3. Điểm mấu chốt: được quyền dùng thương mại, sửa đổi, phân phối, **nhưng nếu phân phối sản phẩm phái sinh thì phải giữ giấy phép tương thích GPL và mở mã nguồn**.
 - **MIT / Apache-2.0 (Permissive):** Thoáng hơn GPL (Site Kit by Google dùng Apache-2.0). Cho phép dùng lại trong cả phần mềm đóng nguồn, miễn giữ thông báo bản quyền và giấy phép; Apache-2.0 còn có điều khoản cấp quyền bằng sáng chế rõ ràng.
 - **Tại sao không được dùng bản bẻ khóa (Nulled)?** Vi phạm bản quyền/giấy phép, thường bị chèn mã độc (backdoor, spam SEO, đánh cắp dữ liệu admin), không nhận được bản vá bảo mật và bị trừ thẳng 1 điểm trong Rubric.
 
@@ -23,7 +23,7 @@
 - **HTTPS & SSL/TLS:** Mã hóa dữ liệu truyền giữa trình duyệt người dùng và máy chủ (bảo vệ mật khẩu đăng nhập, form liên hệ, thông tin đơn hàng), xác thực danh tính máy chủ qua chứng chỉ số (Let's Encrypt), đồng thời là yếu tố xếp hạng SEO của Google.
 
 ### 4. Kiến trúc WordPress, Child Theme & Custom Plugin
-- **Tại sao phải dùng Child Theme (`antech-child`) thay vì sửa trực tiếp Parent Theme (`Blocksy`)?**
+- **Tại sao phải dùng Child Theme (`antech-child`) thay vì sửa trực tiếp Parent Theme (`Astra`)?**
   - Nếu sửa trực tiếp vào Parent Theme, toàn bộ code chỉnh sửa sẽ bị **ghi đè và mất trắng** mỗi khi Parent Theme cập nhật phiên bản mới. Child Theme kế thừa toàn bộ giao diện/tính năng của Parent Theme và chỉ ghi đè các phần tùy biến một cách an toàn.
 - **WordPress Hooks (`add_action` vs `add_filter`):**
   - `add_action`: chèn thêm hành động tại một thời điểm cụ thể (ví dụ `wp_enqueue_scripts` để nạp CSS/JS, `woocommerce_after_add_to_cart_form` để in khung cam kết bảo hành).
@@ -33,14 +33,14 @@
 ### 5. SEO (`sitemap.xml`, `robots.txt`, Indexing) & Tốc độ
 - **`sitemap_index.xml`:** Bản đồ danh sách URL giúp Googlebot phát hiện và index nhanh bài viết/sản phẩm mới.
 - **`robots.txt`:** Hướng dẫn bot được phép/không nên crawl đường dẫn nào (`/wp-admin/`, `/cart/`, `/checkout/`), **không phải** công cụ bảo mật.
-- **Core Web Vitals / PageSpeed:** LCP (tốc độ hiện nội dung lớn nhất), CLS (độ dịch chuyển bố cục), TBT/INP (độ phản hồi). Cải thiện bằng theme nhẹ (Blocksy), ảnh WebP + lazy-load, Page Cache và hạn chế plugin thừa.
+- **Core Web Vitals / PageSpeed:** LCP (tốc độ hiện nội dung lớn nhất), CLS (độ dịch chuyển bố cục), TBT/INP (độ phản hồi). Cải thiện bằng theme nhẹ (Astra), nén ảnh (Smush/WebP) + lazy-load, Page Cache và hạn chế plugin thừa.
 
 ---
 
 ## Phần 2: Câu Hỏi Trọng Tâm Theo Vai Trò Từng Thành Viên
 
 - **Nguyễn Văn An:** Giải thích cấu trúc `antech-toolkit` (`register_rest_route`, `wp_options`, nonce, `wp_remote_post`), cách chặn brute-force, quy trình test Backup/Restore trên UpdraftPlus, cách kéo Mobile PageSpeed lên ≥ 75 và nội dung Pull Request OSS.
-- **Nguyễn Quỳnh Như:** Giải thích cách `antech-child` kế thừa Blocksy (`Template: blocksy`, `wp_enqueue_style`), giải thích 3 hook trong `functions.php`, cách cấu hình 2 phương thức thanh toán thử + Coupon trong WooCommerce, và phân biệt giấy phép GPL / Apache / Unsplash trong `LICENSES_AND_CREDITS.md`.
+- **Nguyễn Quỳnh Như:** Giải thích cách `antech-child` kế thừa Astra (`Template: astra`, `wp_enqueue_style`), giải thích 3 hook trong `functions.php`, cách cấu hình 2 phương thức thanh toán thử + Coupon trong WooCommerce, và phân biệt giấy phép GPL / Apache / Unsplash trong `LICENSES_AND_CREDITS.md`.
 - **Đỗ Ngọc Thanh Tâm:** Giải thích quy trình viết & fact-check 20 bài SEO (tránh lỗi AI bịa), cách chấm điểm Rank Math, cách kiểm tra `sitemap_index.xml` / `robots.txt`, quy trình Request Indexing trên Google Search Console và kiểm chứng `site:vanan.id.vn`.
 
 ---

@@ -8,14 +8,14 @@
 
 ---
 
-## Lần 1: Tạo Child Theme `antech-child` kế thừa từ Parent Theme Blocksy
+## Lần 1: Tạo Child Theme `antech-child` kế thừa từ Parent Theme Astra
 - **Ngày thực hiện:** `11/12`
-- **Hỏi AI việc gì:** Nhờ AI viết file `style.css` và `functions.php` cho Child Theme kế thừa Blocksy để nạp CSS tùy biến.
+- **Hỏi AI việc gì:** Nhờ AI viết file `style.css` và `functions.php` cho Child Theme kế thừa Astra để nạp CSS tùy biến.
 - **AI sai hoặc thiếu chỗ nào:**
-  - AI dùng `@import url("../blocksy/style.css");` trong `style.css` (cách cũ gây chậm tải trang trên Mobile) và đặt sai handle dependency khi enqueue nên CSS của Child Theme bị nạp **trước** CSS của Parent Theme, làm các quy tắc màu sắc Antech không ghi đè được.
+  - AI dùng `@import url("../astra/style.css");` trong `style.css` (cách cũ gây chậm tải trang trên Mobile) và đặt sai handle dependency khi enqueue nên CSS của Child Theme bị nạp **trước** CSS của Parent Theme, làm các quy tắc màu sắc Antech không ghi đè được.
 - **Mình kiểm tra và sửa thế nào:**
   - Tra cứu WordPress Theme Handbook về chuẩn Child Theme hiện đại.
-  - Xóa `@import`, dùng `wp_enqueue_style` trong `functions.php` với `array( 'ct-style' )` (handle của Blocksy) và truyền `filemtime()` làm version để tự động xóa cache trình duyệt khi sửa CSS.
+  - Xóa `@import`, dùng `wp_enqueue_style` trong `functions.php` với `array( 'astra-theme-css' )` (handle của Astra) và truyền `filemtime()` làm version để tự động xóa cache trình duyệt khi sửa CSS.
   - Kiểm tra bằng Inspect Element trên Mobile và Desktop: toàn bộ màu thương hiệu Antech áp dụng chính xác và không tải trùng file CSS.
 
 ---

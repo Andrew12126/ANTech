@@ -22,7 +22,7 @@ Tài liệu hướng dẫn chi tiết từng bước triển khai website **Ante
 
 ## Bước 2: Cài đặt Parent Theme, Child Theme & Custom Plugin (An & Như — 10/12–12/12)
 
-1. Vào `Giao diện -> Thêm mới`, tìm và cài đặt **Blocksy** (miễn phí từ WordPress.org, GPLv2+). Không cần kích hoạt Blocksy trực tiếp.
+1. Vào `Giao diện -> Thêm mới`, tìm và cài đặt **Astra** (miễn phí từ WordPress.org, GPLv2+). Không cần giữ kích hoạt Astra trực tiếp sau khi kích hoạt Child Theme.
 2. Nén thư mục `wp-content/themes/antech-child/` thành `antech-child.zip` (hoặc dùng file đã đóng gói trong `d:\OSS\dist\antech-child.zip`).
    - Vào `Giao diện -> Thêm mới -> Tải giao diện lên` -> Chọn `antech-child.zip` -> **Cài đặt** -> **Kích hoạt**.
 3. Nén thư mục `wp-content/plugins/antech-toolkit/` thành `antech-toolkit.zip` (hoặc dùng `d:\OSS\dist\antech-toolkit.zip`).
@@ -55,7 +55,7 @@ Tài liệu hướng dẫn chi tiết từng bước triển khai website **Ante
    - **Tạo Mã giảm giá (`Tiếp thị -> Mã ưu đãi`):**
      - `ANTECH10` — Giảm 10% toàn bộ giỏ hàng.
      - `OSS2026` — Giảm thẳng 50.000₫ cho đơn từ 300.000₫.
-3. **Form liên hệ:** Cài **Contact Form 7**, tạo form liên hệ chuẩn (Họ tên, Email, Chủ đề, Nội dung) và nhúng vào trang `Liên hệ`.
+3. **Form liên hệ:** Sử dụng **SureForms** (hoặc Contact Form 7), tạo form liên hệ chuẩn (Họ tên, Email, Chủ đề, Nội dung) và gắn vào trang `Liên hệ` (`contact-us`).
 
 ---
 

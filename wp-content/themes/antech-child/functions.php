@@ -2,7 +2,7 @@
 /**
  * Antech Child Theme functions and definitions.
  *
- * Ke thua tu Parent Theme Blocksy (GPL-2.0-or-later).
+ * Ke thua tu Parent Theme Astra (GPL-2.0-or-later).
  * Cung cap:
  * 1. Nap CSS child theme chuan WordPress (khong dung @import).
  * 2. Nhan phan tram giam gia tu dong cho WooCommerce (ho tro ca san pham bien the).
@@ -18,15 +18,15 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * 1. Nap stylesheet cua Antech Child sau stylesheet cua Blocksy.
+ * 1. Nap stylesheet cua Antech Child sau stylesheet cua Astra.
  * Dung filemtime() lam version de tu dong xoa cache trinh duyet khi chinh sua CSS.
  */
 function antech_child_enqueue_styles() {
 	$style_path = get_stylesheet_directory() . '/style.css';
 	$version    = file_exists( $style_path ) ? filemtime( $style_path ) : '1.0.0';
 
-	// Neu Blocksy da dang ky handle 'ct-style', dat no lam dependency de child CSS ghi de dung thu tu.
-	$deps = wp_style_is( 'ct-style', 'registered' ) ? array( 'ct-style' ) : array();
+	// Neu Astra da dang ky handle 'astra-theme-css', dat no lam dependency de child CSS ghi de dung thu tu.
+	$deps = wp_style_is( 'astra-theme-css', 'registered' ) ? array( 'astra-theme-css' ) : array();
 
 	wp_enqueue_style(
 		'antech-child-style',
@@ -98,9 +98,9 @@ function antech_product_warranty_box() {
 	}
 
 	$benefits = array(
-		'Cam kết sản phẩm công nghệ chính hãng 100%, nguyên seal.',
-		'Bảo hành 12 tháng tiêu chuẩn, hỗ trợ 1 đổi 1 trong 15 ngày nếu lỗi nhà sản xuất.',
-		'Hỗ trợ tư vấn kỹ thuật & cài đặt từ xa miễn phí bởi đội ngũ Antech.',
+		'Cam kết chính hãng 100% — Nguyên seal, đầy đủ hóa đơn & xuất xứ rõ ràng.',
+		'Lỗi 1 đổi 1 trong 15 ngày đầu & hỗ trợ cài đặt phần mềm học tập/làm việc miễn phí.',
+		'Bảo hành tiêu chuẩn 12 tháng, hỗ trợ tư vấn kỹ thuật từ xa trọn đời bởi Antech.',
 		'Áp dụng mã ưu đãi ANTECH10 hoặc OSS2026 tại bước giỏ hàng (chế độ thử nghiệm).',
 	);
 	?>

@@ -11,7 +11,7 @@ Tài liệu này liệt kê đầy đủ **100% nền tảng, giao diện (Theme
 | Thành phần | Nhà phát triển | Phiên bản / Nguồn tải | Giấy phép | Ghi chú |
 | :--- | :--- | :--- | :--- | :--- |
 | **WordPress Core** | WordPress Foundation | `wordpress.org` (6.x) | GPL-2.0-or-later | CMS mã nguồn mở |
-| **Blocksy** *(Parent Theme)* | CreativeThemes | `wordpress.org/themes/blocksy/` | GPL-2.0-or-later | Bản miễn phí chính chủ |
+| **Astra** *(Parent Theme)* | Brainstorm Force | `wordpress.org/themes/astra/` | GPL-2.0-or-later | Bản miễn phí chính chủ |
 | **Antech Child** *(Child Theme)* | Antech OSS Team | Repo GitHub nhóm | GPL-2.0-or-later | Tùy biến giao diện & WooCommerce hooks |
 
 ---
@@ -24,7 +24,10 @@ Tài liệu này liệt kê đầy đủ **100% nền tảng, giao diện (Theme
 | **WooCommerce** | `wordpress.org/plugins/woocommerce/` | Quản lý sản phẩm, giỏ hàng, ≥2 thanh toán thử, mã giảm giá | GPL-3.0-or-later |
 | **Rank Math SEO** | `wordpress.org/plugins/seo-by-rank-math/` | Sitemap XML, chỉnh sửa `robots.txt`, tối ưu On-page SEO 20 bài viết | GPL-3.0-or-later |
 | **Site Kit by Google** | `wordpress.org/plugins/google-site-kit/` | Kết nối chính chủ Google Search Console & Google Analytics (GA4) | Apache-2.0 |
-| **Contact Form 7** | `wordpress.org/plugins/contact-form-7/` | Biểu mẫu liên hệ chuẩn trên trang Liên hệ | GPL-2.0-or-later |
+| **SureForms** | `wordpress.org/plugins/sureforms/` | Biểu mẫu liên hệ chuẩn trên trang Liên hệ | GPL-2.0-or-later |
+| **Spectra (Spectra Blocks)** | `wordpress.org/plugins/ultimate-addons-for-gutenberg/` | Xây dựng bố cục trang chủ & khối giao diện Gutenberg | GPL-2.0-or-later |
+| **CartFlows** | `wordpress.org/plugins/cartflows/` | Tối ưu luồng thanh toán WooCommerce | GPL-3.0-or-later |
+| **Smush** | `wordpress.org/plugins/wp-smushit/` | Nén nhẹ & tối ưu dung lượng hình ảnh tải trang | GPL-2.0-or-later |
 | **Limit Login Attempts Reloaded** | `wordpress.org/plugins/limit-login-attempts-reloaded/` | Giới hạn số lần đăng nhập sai, chống tấn công Brute-Force | GPL-2.0-or-later |
 | **Simple Cloudflare Turnstile** | `wordpress.org/plugins/simple-cloudflare-turnstile/` | Captcha chống bot cho trang đăng nhập & form liên hệ | GPL-2.0-or-later |
 | **UpdraftPlus** *(hoặc WPvivid)* | `wordpress.org/plugins/updraftplus/` | Sao lưu định kỳ (DB + Files) & khôi phục website | GPL-3.0-or-later |
