@@ -38,6 +38,26 @@ function antech_child_enqueue_styles() {
 add_action( 'wp_enqueue_scripts', 'antech_child_enqueue_styles', 20 );
 
 /**
+ * 1b. Khi kich hoat Antech Child lan dau, tu dong giu nguyen Menu & Logo tu Astra
+ * de giao dien trang chu khong bi mat thanh dieu huong khi chuyen tu theme cha sang child theme.
+ */
+function antech_child_preserve_parent_mods() {
+	$parent_mods = get_option( 'theme_mods_astra' );
+	if ( ! is_array( $parent_mods ) ) {
+		return;
+	}
+
+	if ( empty( get_theme_mod( 'nav_menu_locations' ) ) && ! empty( $parent_mods['nav_menu_locations'] ) ) {
+		set_theme_mod( 'nav_menu_locations', $parent_mods['nav_menu_locations'] );
+	}
+
+	if ( ! get_theme_mod( 'custom_logo' ) && ! empty( $parent_mods['custom_logo'] ) ) {
+		set_theme_mod( 'custom_logo', $parent_mods['custom_logo'] );
+	}
+}
+add_action( 'after_switch_theme', 'antech_child_preserve_parent_mods' );
+
+/**
  * 2. Filter WooCommerce: Hien thi nhan phan tram giam gia (vi du: -20%) thay cho chu "Sale!" mac dinh.
  * Co kiem tra an toan tranh loi chia cho 0 va ho tro ca san pham don (Simple) lan bien the (Variable).
  *
