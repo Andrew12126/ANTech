@@ -108,16 +108,67 @@ class Antech_AI_Chatbot {
 			);
 		}
 
-		$model    = ! empty( $options['gemini_model'] ) ? $options['gemini_model'] : 'gemini-2.5-flash';
+		$primary_model = ! empty( $options['gemini_model'] ) ? $options['gemini_model'] : 'gemini-2.5-flash';
+		$result        = $this->request_gemini( $primary_model, $api_key, (string) $options['bot_system_prompt'], $message );
+
+		// Tu dong thu model du phong nhe hon neu model chinh bi gioi han quota/model not found.
+		if ( ! $result['ok'] && in_array( (int) $result['status'], array( 400, 404, 429 ), true ) && 'gemini-2.5-flash-lite' !== $primary_model ) {
+			$fallback = $this->request_gemini( 'gemini-2.5-flash-lite', $api_key, (string) $options['bot_system_prompt'], $message );
+			if ( $fallback['ok'] ) {
+				$result = $fallback;
+			}
+		}
+
+		if ( ! $result['ok'] ) {
+			if ( 0 === (int) $result['status'] ) {
+				return new WP_REST_Response(
+					array( 'reply' => 'Không thể kết nối tới máy chủ AI lúc này. Vui lòng thử lại sau hoặc nhắn Zalo Antech!' ),
+					502
+				);
+			}
+
+			$friendly = 'Trợ lý AI đang bận hoặc API Key hết hạn mức. Bạn có thể liên hệ trực tiếp qua nút Zalo/Facebook nhé!';
+			if ( current_user_can( 'manage_options' ) && ! empty( $result['error'] ) ) {
+				$friendly .= sprintf( "\n\n[Admin Debug HTTP %d]: %s", (int) $result['status'], $result['error'] );
+			}
+
+			return new WP_REST_Response( array( 'reply' => $friendly ), 200 );
+		}
+
+		return new WP_REST_Response( array( 'reply' => $result['reply'] ), 200 );
+	}
+
+	/**
+	 * Goi Google Gemini API cho 1 model cu the va tach dung phan van ban tra loi.
+	 *
+	 * @param string $model         Ten model Gemini.
+	 * @param string $api_key       Gemini API Key.
+	 * @param string $system_prompt System instruction.
+	 * @param string $message       Cau hoi nguoi dung.
+	 * @return array
+	 */
+	private function request_gemini( $model, $api_key, $system_prompt, $message ) {
 		$endpoint = sprintf(
 			'https://generativelanguage.googleapis.com/v1beta/models/%s:generateContent',
 			rawurlencode( $model )
 		);
 
+		$gen_config = array(
+			'temperature'     => 0.6,
+			'maxOutputTokens' => 1200,
+		);
+
+		// Tat thinking budget tren dong 2.5 de tranh an het token tra loi va tang toc phan hoi.
+		if ( 0 === strpos( $model, 'gemini-2.5' ) ) {
+			$gen_config['thinkingConfig'] = array(
+				'thinkingBudget' => 0,
+			);
+		}
+
 		$payload = array(
 			'systemInstruction' => array(
 				'parts' => array(
-					array( 'text' => (string) $options['bot_system_prompt'] ),
+					array( 'text' => $system_prompt ),
 				),
 			),
 			'contents'          => array(
@@ -128,16 +179,13 @@ class Antech_AI_Chatbot {
 					),
 				),
 			),
-			'generationConfig'  => array(
-				'temperature'     => 0.6,
-				'maxOutputTokens' => 450,
-			),
+			'generationConfig'  => $gen_config,
 		);
 
 		$response = wp_remote_post(
 			$endpoint,
 			array(
-				'timeout' => 20,
+				'timeout' => 25,
 				'headers' => array(
 					'Content-Type'   => 'application/json; charset=utf-8',
 					'x-goog-api-key' => $api_key,
@@ -147,25 +195,52 @@ class Antech_AI_Chatbot {
 		);
 
 		if ( is_wp_error( $response ) ) {
-			return new WP_REST_Response(
-				array( 'reply' => 'Không thể kết nối tới máy chủ AI lúc này. Vui lòng thử lại sau hoặc nhắn Zalo Antech!' ),
-				502
+			return array(
+				'ok'     => false,
+				'status' => 0,
+				'error'  => $response->get_error_message(),
 			);
 		}
 
-		$status_code = wp_remote_retrieve_response_code( $response );
+		$status_code = (int) wp_remote_retrieve_response_code( $response );
 		$body        = json_decode( wp_remote_retrieve_body( $response ), true );
 
-		if ( 200 !== $status_code || empty( $body['candidates'][0]['content']['parts'][0]['text'] ) ) {
-			return new WP_REST_Response(
-				array( 'reply' => 'Trợ lý AI đang bận hoặc API Key hết hạn mức. Bạn có thể liên hệ trực tiếp qua nút Zalo/Facebook nhé!' ),
-				200
+		if ( 200 !== $status_code ) {
+			$err_msg = ! empty( $body['error']['message'] ) ? sanitize_text_field( (string) $body['error']['message'] ) : 'Unknown API error';
+			return array(
+				'ok'     => false,
+				'status' => $status_code,
+				'error'  => $err_msg,
 			);
 		}
 
-		$reply = trim( (string) $body['candidates'][0]['content']['parts'][0]['text'] );
+		$reply_parts = array();
+		if ( ! empty( $body['candidates'][0]['content']['parts'] ) && is_array( $body['candidates'][0]['content']['parts'] ) ) {
+			foreach ( $body['candidates'][0]['content']['parts'] as $part ) {
+				if ( ! empty( $part['thought'] ) ) {
+					continue;
+				}
+				if ( ! empty( $part['text'] ) ) {
+					$reply_parts[] = trim( (string) $part['text'] );
+				}
+			}
+		}
 
-		return new WP_REST_Response( array( 'reply' => $reply ), 200 );
+		$reply = trim( implode( "\n", $reply_parts ) );
+		if ( '' === $reply ) {
+			$finish_reason = ! empty( $body['candidates'][0]['finishReason'] ) ? sanitize_text_field( (string) $body['candidates'][0]['finishReason'] ) : 'EMPTY';
+			return array(
+				'ok'     => false,
+				'status' => 200,
+				'error'  => 'No text returned (finishReason: ' . $finish_reason . ')',
+			);
+		}
+
+		return array(
+			'ok'     => true,
+			'status' => 200,
+			'reply'  => $reply,
+		);
 	}
 
 	/**
