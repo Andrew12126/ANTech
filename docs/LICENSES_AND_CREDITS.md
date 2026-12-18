@@ -54,7 +54,18 @@ Tài liệu này liệt kê đầy đủ **100% nền tảng, giao diện (Theme
 | 1 | Trang chủ — Hero Banner | Bàn làm việc công nghệ hiện đại | Unsplash *(cập nhật tên tác giả)* | `https://unsplash.com/photos/...` | Unsplash License |
 | 2 | Trang chủ — Danh mục Laptop | Laptop lập trình tối giản | Pexels *(cập nhật tên tác giả)* | `https://www.pexels.com/photo/...` | Pexels License |
 | 3 | Sản phẩm #01 — Bàn phím cơ | Bàn phím cơ custom đèn LED | Unsplash *(cập nhật)* | `https://unsplash.com/photos/...` | Unsplash License |
-| 4 | Bài viết SEO #01 – #20 | *(Bổ sung đủ link ảnh cho từng bài sau khi xuất bản)* | Tự chụp / Unsplash / Pexels | `...` | Tự chụp / Miễn phí bản quyền |
+| 4 | Bài viết SEO #01 — Laptop SV CNTT | Bàn làm việc laptop lập trình | Howard Bouchevereau / Unsplash | `https://unsplash.com/` | Unsplash License |
+| 5 | Bài viết SEO #02 — Ảnh 1 | Bàn phím cơ custom nhiều màu | Patrick Breen / Wikimedia Commons | `https://commons.wikimedia.org/wiki/File:2018_Bay_Area_Mechanical_Keyboard_Meetup_(31006275737).jpg` | CC BY 2.0 |
+| 6 | Bài viết SEO #02 — Ảnh 2 | Công tắc switch bàn phím cơ dưới lớp keycap | Wyatt8740 / Wikimedia Commons | `https://commons.wikimedia.org/wiki/File:ALPS_SKCMAP_Black_keyboard_switches_on_Dell_AT101W.jpg` | CC0 |
+| 7 | Bài viết SEO #03 — Ảnh 1 | Adapter M.2 NVMe SSD gắn trên khe laptop | Siarhei V / Wikimedia Commons | `https://commons.wikimedia.org/wiki/File:ExpressCard_to_M.2_NVMe_SSD_adapter_installed_in_Lenovo_ThinkPad_X220_ExpressCard_slot_bay.jpg` | CC BY-SA 4.0 |
+| 8 | Bài viết SEO #03 — Ảnh 2 | Cấu trúc khe cắm SSD NVMe bên trong laptop Razer Blade | Benlisquare / Wikimedia Commons | `https://commons.wikimedia.org/wiki/File:Razer_Blade_Pro_17_(2020_model)_with_backplate_removed.jpg` | CC BY-SA 4.0 |
+| 9 | Bài viết SEO #04 — Ảnh 1 | Hai đầu kết nối USB Type-C cận cảnh | Logant547 / Wikimedia Commons | `https://commons.wikimedia.org/wiki/File:Two_USB-C_connectors_being_held.jpg` | CC BY 4.0 |
+| 10 | Bài viết SEO #04 — Ảnh 2 | Laptop trang bị cổng kết nối cạnh bên | PantheraLeo1359531 / Wikimedia Commons | `https://commons.wikimedia.org/wiki/File:Laptop_der_Marke_exone_go_20240203_HOF06886_RAW-Export_000276.png` | CC BY 4.0 |
+| 11 | Bài viết SEO #05 — Ảnh 1 | Bàn phím cơ custom thiết kế tối giản trên bàn | BareSphereMass / Wikimedia Commons | `https://commons.wikimedia.org/w/index.php?curid=86116536` | CC BY-SA 4.0 |
+| 12 | Bài viết SEO #05 — Ảnh 2 | Ngâm rửa keycap khi vệ sinh bàn phím cơ | Deskthority user 'Tuxsavvy' / Wikimedia Commons | `https://commons.wikimedia.org/wiki/File:HHKB_Pro_JP_Type-S_keycaps_and_steradent.jpg` | Public Domain |
+| 13 | Bài viết SEO #06 — Ảnh 1 | Thiết lập hai màn hình lập trình tại bàn làm việc | Startup Stock Photos / StockSnap | `https://stocksnap.io/photo/coding-programming-SCC00WCQ3I` | CC0 1.0 |
+| 14 | Bài viết SEO #06 — Ảnh 2 | Lập trình viên làm việc trên laptop & màn hình | Openverse Contributor / Rawpixel | `https://www.rawpixel.com/image/6113542/photo-image-public-domain-logo-laptop` | CC0 1.0 |
+| 15 | Bài viết SEO #07 – #20 *(Như & Tâm bổ sung)* | *(Ảnh cho 14 bài của Như & Tâm)* | Tự chụp / Unsplash / Pexels / Wikimedia | `...` | Miễn phí bản quyền |
 
 ---
 

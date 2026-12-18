@@ -39,23 +39,23 @@
 > 4. **Internal Links:** Mỗi bài có ít nhất 2 liên kết nội bộ tới bài liên quan hoặc sản phẩm Antech.
 > 5. **Google Index:** Kiểm tra bằng lệnh `site:vanan.id.vn/<slug>` và công cụ **URL Inspection** trong Google Search Console.
 
-| STT | Tiêu đề bài viết dự kiến | Chuyên mục | Từ khóa chính | Người viết | Hạn đăng | Điểm Rank Math | Google Index |
+| STT | Tiêu đề bài viết & URL thực tế | Chuyên mục | Từ khóa chính | Người viết | Hạn đăng | Điểm Rank Math | Google Index |
 | :-: | :--- | :--- | :--- | :--- | :-: | :-: | :-: |
-| 1 | Hướng dẫn chọn mua laptop cho sinh viên CNTT năm 2026 | Tư vấn mua | laptop sinh viên CNTT | Nguyễn Văn An | 12/12 | .../100 | [ ] |
-| 2 | So sánh switch cơ Red, Brown và Blue: Nên chọn loại nào để gõ code? | Kiến thức phần cứng | so sánh switch bàn phím cơ | Nguyễn Văn An | 12/12 | .../100 | [ ] |
-| 3 | SSD NVMe Gen 4 và Gen 5 khác nhau gì? Có đáng nâng cấp không? | Kiến thức phần cứng | SSD NVMe Gen 4 và Gen 5 | Nguyễn Văn An | 13/12 | .../100 | [ ] |
-| 4 | Chuẩn kết nối USB-C, Thunderbolt 4 và USB4: Giải thích dễ hiểu | Kiến thức phần cứng | Thunderbolt 4 và USB4 | Nguyễn Văn An | 14/12 | .../100 | [ ] |
-| 5 | Hướng dẫn vệ sinh và bảo dưỡng bàn phím cơ đúng cách tại nhà | Thủ thuật công nghệ | vệ sinh bàn phím cơ | Nguyễn Văn An | 15/12 | .../100 | [ ] |
-| 6 | Tại sao lập trình viên nên dùng màn hình rời? Cách chọn độ phân giải chuẩn | Tư vấn mua | màn hình rời cho lập trình viên | Nguyễn Văn An | 16/12 | .../100 | [ ] |
-| 7 | Top 5 bàn phím cơ layout 75% đáng mua nhất cho góc làm việc gọn gàng | Đánh giá sản phẩm | bàn phím cơ layout 75% | Nguyễn Quỳnh Như | 12/12 | .../100 | [ ] |
-| 8 | Đánh giá chi tiết chuột công thái học không dây: Có giúp giảm đau cổ tay? | Đánh giá sản phẩm | chuột công thái học không dây | Nguyễn Quỳnh Như | 13/12 | .../100 | [ ] |
-| 9 | Chọn tai nghe chống ồn chủ động (ANC) cho học tập và làm việc từ xa | Tư vấn mua | tai nghe chống ồn ANC | Nguyễn Quỳnh Như | 13/12 | .../100 | [ ] |
-| 10 | Cách chọn Hub chuyển đổi Type-C không bị nóng và sụt nguồn | Tư vấn mua | hub chuyển đổi Type-C | Nguyễn Quỳnh Như | 14/12 | .../100 | [ ] |
-| 11 | Setup góc học tập tối giản (Minimalist Desk) dưới 3 triệu đồng cho sinh viên | Góc Setup | setup góc học tập tối giản | Nguyễn Quỳnh Như | 15/12 | .../100 | [ ] |
-| 12 | So sánh sạc nhanh GaN 65W và 100W: Loại nào phù hợp với laptop? | Đánh giá sản phẩm | sạc nhanh GaN 65W và 100W | Nguyễn Quỳnh Như | 16/12 | .../100 | [ ] |
-| 13 | Nên mua đèn treo màn hình (Lightbar) hay đèn bàn truyền thống? | Góc Setup | đèn treo màn hình lightbar | Nguyễn Quỳnh Như | 17/12 | .../100 | [ ] |
-| 14 | 10 phím tắt Windows 11 giúp sinh viên làm việc nhanh gấp đôi | Thủ thuật công nghệ | phím tắt Windows 11 | Đỗ Ngọc Thanh Tâm | 12/12 | .../100 | [ ] |
-| 15 | Cách kiểm tra pin laptop và mẹo kéo dài tuổi thọ pin chuẩn kỹ thuật | Thủ thuật công nghệ | cách kiểm tra pin laptop | Đỗ Ngọc Thanh Tâm | 13/12 | .../100 | [ ] |
+| 1 | [Hướng dẫn chọn mua laptop sinh viên CNTT năm 2026 chuẩn kỹ thuật](https://vanan.id.vn/laptop-sinh-vien-cntt-2026/) | Tư vấn mua | laptop sinh viên CNTT | Nguyễn Văn An | 18/12 | ≥ 80/100 | [ ] |
+| 2 | [So sánh switch bàn phím cơ Red, Brown và Blue: Chọn loại nào gõ code?](https://vanan.id.vn/so-sanh-switch-ban-phim-co/) | Kiến thức phần cứng | so sánh switch bàn phím cơ | Nguyễn Văn An | 18/12 | **84/100** | [ ] |
+| 3 | [SSD NVMe Gen 4 và Gen 5 khác nhau gì? Có đáng nâng cấp năm 2026?](https://vanan.id.vn/ssd-nvme-gen-4-va-gen-5/) | Kiến thức phần cứng | SSD NVMe Gen 4 và Gen 5 | Nguyễn Văn An | 18/12 | **84/100** | [ ] |
+| 4 | [USB-C, Thunderbolt 4 và USB4 khác gì nhau? Giải thích dễ hiểu](https://vanan.id.vn/thunderbolt-4-va-usb4/) | Kiến thức phần cứng | Thunderbolt 4 và USB4 | Nguyễn Văn An | 18/12 | **81/100** | [ ] |
+| 5 | [Cách vệ sinh bàn phím cơ tại nhà sạch như mới trong 15 phút](https://vanan.id.vn/ve-sinh-ban-phim-co/) | Thủ thuật công nghệ | vệ sinh bàn phím cơ | Nguyễn Văn An | 18/12 | **84/100** | [ ] |
+| 6 | [6 lý do nên dùng màn hình rời cho lập trình viên & cách chọn chuẩn 2026](https://vanan.id.vn/man-hinh-roi-cho-lap-trinh-vien/) | Tư vấn mua | màn hình rời cho lập trình viên | Nguyễn Văn An | 18/12 | **84/100** | [ ] |
+| 7 | [Top 5 bàn phím cơ layout 75% đáng mua nhất cho góc làm việc gọn gàng](https://vanan.id.vn/top-5-ban-phim-co-layout-75-dang-mua-nhat-cho-goc-lam-viec-gon-gang/) | Đánh giá sản phẩm | bàn phím cơ layout 75% | Nguyễn Quỳnh Như | 18/12 | .../100 | [ ] |
+| 8 | [Đánh giá chi tiết chuột công thái học không dây: Có giúp giảm đau cổ tay?](https://vanan.id.vn/danh-gia-chi-tiet-chuot-cong-thai-hoc-khong-day-co-giup-giam-dau-co-tay/) | Đánh giá sản phẩm | chuột công thái học không dây | Nguyễn Quỳnh Như | 18/12 | .../100 | [ ] |
+| 9 | [Chọn tai nghe chống ồn chủ động (ANC) cho học tập và làm việc từ xa](https://vanan.id.vn/tai-nghe-chong-on-anc-cach-chon-tot-nhat-cho-hoc-tap/) | Tư vấn mua | tai nghe chống ồn ANC | Nguyễn Quỳnh Như | 18/12 | .../100 | [ ] |
+| 10 | [Cách chọn Hub chuyển đổi Type-C không bị nóng và sụt nguồn](https://vanan.id.vn/hub-chuyen-doi-type-c-cach-chon-tranh-nong-sut-nguon/) | Tư vấn mua | hub chuyển đổi Type-C | Nguyễn Quỳnh Như | 18/12 | .../100 | [ ] |
+| 11 | [Setup góc học tập tối giản (Minimalist Desk) dưới 3 triệu đồng cho sinh viên](https://vanan.id.vn/setup-goc-hoc-tap-toi-gian-minimalist-desk-duoi-3-trieu-dong-cho-sinh-vien/) | Tư vấn mua | setup góc học tập tối giản | Nguyễn Quỳnh Như | 18/12 | .../100 | [ ] |
+| 12 | [So sánh sạc nhanh GaN 65W và 100W: Loại nào phù hợp với laptop?](https://vanan.id.vn/so-sanh-sac-nhanh-gan-65w-va-100w-cho-laptop/) | Đánh giá sản phẩm | sạc nhanh GaN 65W và 100W | Nguyễn Quỳnh Như | 18/12 | .../100 | [ ] |
+| 13 | [Nên mua đèn treo màn hình (Lightbar) hay đèn bàn truyền thống?](https://vanan.id.vn/nen-mua-den-treo-man-hinh-hay-den-ban-truyen-thong/) | Tư vấn mua | đèn treo màn hình lightbar | Nguyễn Quỳnh Như | 18/12 | .../100 | [ ] |
+| 14 | [10 phím tắt Windows 11 giúp sinh viên làm việc nhanh gấp đôi](https://vanan.id.vn/phim-tat-windows-11-cho-sinh-vien/) | Thủ thuật công nghệ | phím tắt Windows 11 | Đỗ Ngọc Thanh Tâm | 18/12 | .../100 | [ ] |
+| 15 | [Cách kiểm tra pin laptop và mẹo kéo dài tuổi thọ pin chuẩn kỹ thuật](https://vanan.id.vn/cach-kiem-tra-pin-laptop-va-meo-keo-dai-tuoi-tho/) | Thủ thuật công nghệ | cách kiểm tra pin laptop | Đỗ Ngọc Thanh Tâm | 18/12 | .../100 | [ ] |
 | 16 | RAM 16GB có còn đủ dùng năm 2026 hay cần nâng cấp lên 32GB? | Kiến thức phần cứng | RAM 16GB hay 32GB | Đỗ Ngọc Thanh Tâm | 14/12 | .../100 | [ ] |
 | 17 | Hướng dẫn tối ưu tốc độ mạng Wi-Fi 6 tại phòng trọ và ký túc xá | Thủ thuật công nghệ | tối ưu mạng Wi-Fi 6 | Đỗ Ngọc Thanh Tâm | 15/12 | .../100 | [ ] |
 | 18 | Màn hình tần số quét 60Hz, 120Hz và 144Hz: Khác biệt thực tế khi sử dụng | Kiến thức phần cứng | màn hình 60Hz 120Hz 144Hz | Đỗ Ngọc Thanh Tâm | 16/12 | .../100 | [ ] |
