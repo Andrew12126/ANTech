@@ -10,7 +10,7 @@ Tài liệu này liệt kê đầy đủ **100% nền tảng, giao diện (Theme
 
 | Thành phần | Nhà phát triển | Phiên bản / Nguồn tải | Giấy phép | Ghi chú |
 | :--- | :--- | :--- | :--- | :--- |
-| **WordPress Core** | WordPress Foundation | [`wordpress.org` (6.x)](https://vanan.id.vn/wp-admin/plugins.php#:~:text=Phi%C3%AAn%20b%E1%BA%A3n%205.7.2%20%7C%20B%E1%BB%9Fi%20Automattic%20%2D%20Anti%2Dspam%20Team%20%7C%20Xem%20chi%20ti%E1%BA%BFt) | GPL-2.0-or-later | CMS mã nguồn mở |
+| **WordPress Core** | WordPress Foundation | [`wordpress.org` (6.x)] | GPL-2.0-or-later | CMS mã nguồn mở |
 | **Astra** *(Parent Theme)* | Brainstorm Force | `wordpress.org/themes/astra/` | GPL-2.0-or-later | Bản miễn phí chính chủ |
 | **Antech Child** *(Child Theme)* | Antech OSS Team | Repo GitHub nhóm | GPL-2.0-or-later | Tùy biến giao diện & WooCommerce hooks |
 
