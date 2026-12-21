@@ -124,3 +124,4 @@
 3. **Ảnh & bản quyền:** Ảnh đại diện + 1–2 ảnh minh họa < 150KB, điền `alt` có từ khóa, dùng ảnh tự chụp hoặc Unsplash/Pexels và **ghi rõ nguồn ở cuối bài**.
 4. **Fact-check chống AI bịa:** Kiểm tra lại số liệu, giá bán, thông số phần cứng thực tế — không copy nguyên văn AI sai.
 5. **Internal Link:** Chèn ít nhất 2 liên kết nội bộ trỏ về sản phẩm laptop hoặc bài viết liên quan trên `vanan.id.vn`.
+

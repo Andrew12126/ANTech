@@ -75,3 +75,4 @@
 ### Việc 5 (15 phút cuối buổi) — Review & Merge Pull Request trên GitHub
 1. Vào `https://github.com/Andrew12126/ANTech` kiểm tra và duyệt **Pull Request** của Như (`feat/nhu-1712`) và Tâm (`feat/tam-1712`), chắc chắn không lộ mật khẩu/API key trước khi bấm **Merge**.
 2. Kiểm tra lại `https://vanan.id.vn/post-sitemap.xml` xác nhận toàn bộ các bài SEO tối nay đã xuất hiện đầy đủ.
+

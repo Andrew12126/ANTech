@@ -18,31 +18,45 @@ Dự án website WordPress thương hiệu **Antech** triển khai tại tên mi
 
 ## 2. Kiến trúc mã nguồn trong Repository
 
-Repository áp dụng mô hình **WordPress Agency Best Practice**: chỉ quản lý mã nguồn tùy biến (`antech-child`, `antech-toolkit`) và tài liệu vận hành OSS (`docs/`). Tuyệt đối **không đưa WordPress Core, `wp-config.php`, mật khẩu, API key hay file backup** lên GitHub.
+Repository áp dụng mô hình **GitHub Open Source Community Standards** + **WordPress Agency Best Practice**: chỉ quản lý mã nguồn tùy biến (`antech-child`, `antech-toolkit`), tài liệu vận hành (`docs/`) và các tệp chuẩn cộng đồng (`.github/`, `CONTRIBUTING.md`, `SECURITY.md`, `CHANGELOG.md`). Tuyệt đối **không đưa WordPress Core, `wp-config.php`, mật khẩu, API key hay file backup** lên GitHub.
 
 ```text
 .
-├── README.md                          # Tổng quan dự án, cài đặt và phân công
-├── LICENSE                            # Giấy phép GPL-2.0-or-later chuẩn WordPress
-├── .gitignore                         # Chặn wp-config.php, .env, *.sql, backups, secrets
+├── .github/
+│   ├── PULL_REQUEST_TEMPLATE.md               # Checklist bảo mật & phạm vi trước khi tạo PR
+│   └── ISSUE_TEMPLATE/
+│       ├── bug_report.md                      # Mẫu báo lỗi website/plugin
+│       └── task.md                            # Mẫu giao việc theo tiêu chí Rubric
+├── .editorconfig                              # Khóa chuẩn UTF-8 + LF, đồng nhất tabs/spaces
+├── .gitignore                                 # Chặn wp-config.php, .env, *.sql, backups, /_local/, /dist/
+├── CHANGELOG.md                               # Nhật ký phiên bản (Keep a Changelog / SemVer)
+├── CONTRIBUTING.md                            # Quy ước nhánh Git, Conventional Commits & phân quyền file
+├── LICENSE                                    # Giấy phép GPL-2.0-or-later chuẩn WordPress
+├── README.md                                  # Tổng quan dự án, cài đặt và bảng đối chiếu Rubric
+├── SECURITY.md                                # Chính sách bảo mật, quản lý API key & quy tắc backup 3-2-1
 ├── wp-content/
 │   ├── themes/
-│   │   └── antech-child/              # Child Theme tùy biến từ Astra (TC 1 & TC 4)
+│   │   └── antech-child/                      # Child Theme tùy biến từ Astra (TC 1 & TC 4)
 │   └── plugins/
-│       └── antech-toolkit/            # Custom Plugin: Zalo/FB + Specs Shortcode + Gemini AI Chatbot (TC 2, TC 4 & Điểm cộng)
+│       └── antech-toolkit/                    # Custom Plugin v1.0.1: Zalo/FB + [antech_specs] + Gemini 3.5 AI (TC 2, 4 & +1đ)
 └── docs/
-    ├── ACTION_PLAN_TONIGHT_17-12.md   # Kế hoạch công việc tối 17/12 cho Nhóm trưởng
-    ├── TEAMMATE_GUIDE_NHU_TAM.md      # Hướng dẫn chi tiết tối 17/12 cho Như & Tâm
-    ├── WORDPRESS_DEPLOYMENT_GUIDE.md  # Hướng dẫn cài đặt & vận hành lên vanan.id.vn
-    ├── LICENSES_AND_CREDITS.md        # Bảng kê Theme, Plugin, Ảnh, Font kèm giấy phép (TC 7)
-    ├── SECURITY_AND_BACKUP.md         # Checklist bảo mật & biên bản test Restore (TC 8)
-    ├── SEO_AND_SPEED_REPORT.md        # Sitemap, robots.txt, 20 bài SEO & PageSpeed (TC 3 & TC 9)
-    ├── OSS_CONTRIBUTION_PR.md         # Quy trình & minh chứng Pull Request OSS (Điểm cộng)
-    ├── DEFENSE_QA_AND_DRILLS.md       # Bộ câu hỏi Vấn đáp & 10 bài tập thao tác 10 phút (TC 11 & TC 12)
-    └── AI_USAGE_LOGS/                 # Nhật ký dùng AI có trách nhiệm từng thành viên (TC 10)
-        ├── ai-log-nguyen-van-an.md
-        ├── ai-log-nguyen-quynh-nhu.md
-        └── ai-log-do-ngoc-thanh-tam.md
+    ├── WORDPRESS_DEPLOYMENT_GUIDE.md          # Hướng dẫn cài đặt & vận hành lên vanan.id.vn
+    ├── LICENSES_AND_CREDITS.md                # Bảng kê Theme, Plugin, Ảnh, Font kèm giấy phép (TC 7)
+    ├── SECURITY_AND_BACKUP.md                 # Checklist bảo mật & biên bản test Restore (TC 8)
+    ├── SEO_AND_SPEED_REPORT.md                # Sitemap, robots.txt, 20 bài SEO & PageSpeed (TC 3 & TC 9)
+    ├── OSS_CONTRIBUTION_PR.md                 # Quy trình & minh chứng Pull Request OSS (Điểm cộng)
+    ├── DEFENSE_QA_AND_DRILLS.md               # Bộ câu hỏi Vấn đáp & 10 bài tập thao tác 10 phút (TC 11 & TC 12)
+    ├── AI_USAGE_LOGS/                         # Nhật ký dùng AI có trách nhiệm từng thành viên (TC 10)
+    │   ├── ai-log-nguyen-van-an.md
+    │   ├── ai-log-nguyen-quynh-nhu.md
+    │   └── ai-log-do-ngoc-thanh-tam.md
+    └── guides/                                # Hướng dẫn cá nhân trọn gói về đích (19–23/12)
+        ├── GUIDE_FINAL_NGUYEN_VAN_AN.md
+        ├── GUIDE_FINAL_NGUYEN_QUYNH_NHU.md
+        ├── GUIDE_FINAL_DO_NGOC_THANH_TAM.md
+        └── archive/                           # Lưu trữ kế hoạch cũ đã qua mốc
+            ├── ACTION_PLAN_TONIGHT_17-12.md
+            └── TEAMMATE_GUIDE_NHU_TAM.md
 ```
 
 ---
@@ -70,8 +84,8 @@ Repository áp dụng mô hình **WordPress Agency Best Practice**: chỉ quản
 | 5 | Tên miền & HTTPS | 0.5 | Tên miền riêng `vanan.id.vn` chạy HTTPS khóa xanh, force SSL | `https://vanan.id.vn/` |
 | 6 | Git & GitHub | 0.5 | Có `README.md`, `LICENSE`, `.gitignore`; 3 thành viên commit đều; không lộ `wp-config.php`/secret | Lịch sử Commit GitHub |
 | 7 | Giấy phép & ghi nguồn | 0.5 | Liệt kê 100% theme, plugin, ảnh, font kèm giấy phép; 0% bản nulled | `docs/LICENSES_AND_CREDITS.md` |
-| 8 | Bảo mật & sao lưu | 0.5 | Mật khẩu mạnh, Limit Login + Cloudflare Turnstile, cập nhật đầy đủ, UpdraftPlus Backup + Restore thành công | `docs/SECURITY_AND_BACKUP.md` |
-| 9 | SEO & tốc độ | 0.5 | `sitemap_index.xml`, `robots.txt` chuẩn; PageSpeed Mobile ≥ 75 (yêu cầu ≥ 50) | `docs/SEO_AND_SPEED_REPORT.md` |
+| 8 | Bảo mật & sao lưu | 0.5 | Mật khẩu mạnh, Limit Login Attempts (4 lần/20 phút), chặn XML-RPC (`403`), cập nhật đầy đủ, UpdraftPlus Backup 3-2-1 + Restore thành công | `docs/SECURITY_AND_BACKUP.md` & [SECURITY.md](SECURITY.md) |
+| 9 | SEO & tốc độ | 0.5 | `sitemap_index.xml`, `robots.txt` chuẩn; LiteSpeed Cache kéo PageSpeed Mobile **85/100** & Desktop **96/100** (yêu cầu Mobile ≥ 50) | `docs/SEO_AND_SPEED_REPORT.md` |
 | 10 | Dùng AI có trách nhiệm | 0.5 | 3 file nhật ký dùng AI riêng (≥ 3 tình huống kiểm chứng & sửa lỗi AI/người) | `docs/AI_USAGE_LOGS/` |
 | 11 | Vấn đáp cá nhân | 1.5 | Slide ghi rõ phần phụ trách + bộ ôn lý thuyết OSS | `docs/DEFENSE_QA_AND_DRILLS.md` |
 | 12 | Thao tác tại chỗ 10 phút | 1.5 | Thực hành 10 kịch bản sửa UI/hook/commit trực tiếp trong 10 phút | `docs/DEFENSE_QA_AND_DRILLS.md` |
@@ -79,11 +93,11 @@ Repository áp dụng mô hình **WordPress Agency Best Practice**: chỉ quản
 
 ---
 
-## 5. Quy tắc bảo mật Git của nhóm
+## 5. Quy tắc đóng góp & bảo mật Git
 
-- Không bao giờ chạy `git add -A` khi thư mục chứa file cấu hình nhạy cảm.
-- Luôn kiểm tra `git status` và `git diff --staged` trước khi commit.
-- Mọi thay đổi đều thực hiện trên nhánh riêng (`feat/an-...`, `feat/nhu-...`, `feat/tam-...`) và tạo Pull Request để thành viên khác review.
+- Đọc đầy đủ quy trình nhánh, Conventional Commits và ma trận phân quyền file tại [CONTRIBUTING.md](CONTRIBUTING.md).
+- Xem chính sách bảo mật, quản lý API Key và quy tắc sao lưu 3-2-1 tại [SECURITY.md](SECURITY.md); theo dõi lịch sử phiên bản tại [CHANGELOG.md](CHANGELOG.md).
+- Không bao giờ chạy `git add -A` khi thư mục chứa file cấu hình nhạy cảm; luôn kiểm tra `git status` và `git diff --staged` trước khi commit.
 
 ## 6. Giấy phép
 
