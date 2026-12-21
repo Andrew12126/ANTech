@@ -108,12 +108,13 @@ class Antech_AI_Chatbot {
 			);
 		}
 
-		$primary_model = ! empty( $options['gemini_model'] ) ? $options['gemini_model'] : 'gemini-2.5-flash';
+		$primary_model = antech_toolkit_normalize_model( $options['gemini_model'] );
 		$result        = $this->request_gemini( $primary_model, $api_key, (string) $options['bot_system_prompt'], $message );
 
-		// Tu dong thu model du phong nhe hon neu model chinh bi gioi han quota/model not found.
-		if ( ! $result['ok'] && in_array( (int) $result['status'], array( 400, 404, 429 ), true ) && 'gemini-2.5-flash-lite' !== $primary_model ) {
-			$fallback = $this->request_gemini( 'gemini-2.5-flash-lite', $api_key, (string) $options['bot_system_prompt'], $message );
+		// Tu dong thu model du phong trong ho Gemini 3 neu model chinh gap loi tam thoi hoac gioi han quota.
+		if ( ! $result['ok'] && in_array( (int) $result['status'], array( 400, 404, 429, 500, 503 ), true ) ) {
+			$fallback_model = ( 'gemini-3.5-flash-lite' === $primary_model ) ? 'gemini-3.6-flash' : 'gemini-3.5-flash-lite';
+			$fallback       = $this->request_gemini( $fallback_model, $api_key, (string) $options['bot_system_prompt'], $message );
 			if ( $fallback['ok'] ) {
 				$result = $fallback;
 			}
@@ -154,15 +155,25 @@ class Antech_AI_Chatbot {
 		);
 
 		$gen_config = array(
-			'temperature'     => 0.6,
-			'maxOutputTokens' => 1200,
+			'maxOutputTokens' => 2048,
 		);
 
-		// Tat thinking budget tren dong 2.5 de tranh an het token tra loi va tang toc phan hoi.
-		if ( 0 === strpos( $model, 'gemini-2.5' ) ) {
+		// Dong Gemini 3 dung thinkingLevel (khong gui thinkingBudget va khong truyen temperature tuy chinh tren 3.5-flash-lite).
+		if ( false !== strpos( $model, 'gemini-3.5-flash-lite' ) ) {
 			$gen_config['thinkingConfig'] = array(
-				'thinkingBudget' => 0,
+				'thinkingLevel' => 'MINIMAL',
 			);
+		} elseif ( 0 === strpos( $model, 'gemini-3' ) ) {
+			$gen_config['thinkingConfig'] = array(
+				'thinkingLevel' => 'LOW',
+			);
+		} else {
+			$gen_config['temperature'] = 0.6;
+			if ( 0 === strpos( $model, 'gemini-2.5' ) ) {
+				$gen_config['thinkingConfig'] = array(
+					'thinkingBudget' => 0,
+				);
+			}
 		}
 
 		$payload = array(

@@ -70,9 +70,8 @@ class Antech_Settings {
 			$output['gemini_api_key'] = $current['gemini_api_key'];
 		}
 
-		$allowed_models = array( 'gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash' );
-		$model          = isset( $input['gemini_model'] ) ? sanitize_text_field( $input['gemini_model'] ) : 'gemini-2.5-flash';
-		$output['gemini_model'] = in_array( $model, $allowed_models, true ) ? $model : 'gemini-2.5-flash';
+		$model                  = isset( $input['gemini_model'] ) ? $input['gemini_model'] : '';
+		$output['gemini_model'] = antech_toolkit_normalize_model( $model );
 
 		$output['bot_name']          = isset( $input['bot_name'] ) ? sanitize_text_field( $input['bot_name'] ) : $output['bot_name'];
 		$output['bot_welcome']       = isset( $input['bot_welcome'] ) ? sanitize_textarea_field( $input['bot_welcome'] ) : $output['bot_welcome'];
@@ -89,8 +88,11 @@ class Antech_Settings {
 			return;
 		}
 
-		$options     = antech_toolkit_get_options();
-		$has_api_key = ! empty( $options['gemini_api_key'] );
+		$options        = antech_toolkit_get_options();
+		$has_api_key    = ! empty( $options['gemini_api_key'] );
+		$allowed_models = antech_toolkit_allowed_models();
+		$current_model  = antech_toolkit_normalize_model( $options['gemini_model'] );
+		$is_legacy      = ! isset( $allowed_models[ $options['gemini_model'] ] );
 		?>
 		<div class="wrap">
 			<h1>Antech Toolkit &amp; AI Assistant</h1>
@@ -162,10 +164,13 @@ class Antech_Settings {
 						<th scope="row"><label for="antech_gemini_model">Model Gemini</label></th>
 						<td>
 							<select id="antech_gemini_model" name="<?php echo esc_attr( ANTECH_TOOLKIT_OPTION ); ?>[gemini_model]">
-								<option value="gemini-2.5-flash" <?php selected( 'gemini-2.5-flash', $options['gemini_model'] ); ?>>gemini-2.5-flash (Khuyên dùng - Nhanh &amp; thông minh)</option>
-								<option value="gemini-2.5-flash-lite" <?php selected( 'gemini-2.5-flash-lite', $options['gemini_model'] ); ?>>gemini-2.5-flash-lite (Tiết kiệm quota)</option>
-								<option value="gemini-2.0-flash" <?php selected( 'gemini-2.0-flash', $options['gemini_model'] ); ?>>gemini-2.0-flash</option>
+								<?php foreach ( $allowed_models as $model_id => $model_label ) : ?>
+									<option value="<?php echo esc_attr( $model_id ); ?>" <?php selected( $model_id, $current_model ); ?>><?php echo esc_html( $model_label ); ?></option>
+								<?php endforeach; ?>
 							</select>
+							<?php if ( $is_legacy ) : ?>
+								<p class="description" style="color: #2563eb;">Model cũ (<code><?php echo esc_html( $options['gemini_model'] ); ?></code>) đã được Google ngừng hỗ trợ. Chatbot đang tự động chuyển sang <code><?php echo esc_html( $current_model ); ?></code>; hãy bấm <strong>Lưu cấu hình</strong> bên dưới để đồng bộ cài đặt.</p>
+							<?php endif; ?>
 						</td>
 					</tr>
 					<tr>
