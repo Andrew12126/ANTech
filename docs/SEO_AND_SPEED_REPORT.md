@@ -47,20 +47,20 @@
 | 4 | [USB-C, Thunderbolt 4 và USB4 khác gì nhau? Giải thích dễ hiểu](https://vanan.id.vn/thunderbolt-4-va-usb4/) | Kiến thức phần cứng | Thunderbolt 4 và USB4 | Nguyễn Văn An | 18/12 | **81/100** | [ ] |
 | 5 | [Cách vệ sinh bàn phím cơ tại nhà sạch như mới trong 15 phút](https://vanan.id.vn/ve-sinh-ban-phim-co/) | Thủ thuật công nghệ | vệ sinh bàn phím cơ | Nguyễn Văn An | 18/12 | **84/100** | [ ] |
 | 6 | [6 lý do nên dùng màn hình rời cho lập trình viên & cách chọn chuẩn 2026](https://vanan.id.vn/man-hinh-roi-cho-lap-trinh-vien/) | Tư vấn mua | màn hình rời cho lập trình viên | Nguyễn Văn An | 18/12 | **84/100** | [ ] |
-| 7 | [Top 5 bàn phím cơ layout 75% đáng mua nhất cho góc làm việc gọn gàng](https://vanan.id.vn/top-5-ban-phim-co-layout-75-dang-mua-nhat-cho-goc-lam-viec-gon-gang/) | Đánh giá sản phẩm | bàn phím cơ layout 75% | Nguyễn Quỳnh Như | 18/12 | .../100 | [ ] |
-| 8 | [Đánh giá chi tiết chuột công thái học không dây: Có giúp giảm đau cổ tay?](https://vanan.id.vn/danh-gia-chi-tiet-chuot-cong-thai-hoc-khong-day-co-giup-giam-dau-co-tay/) | Đánh giá sản phẩm | chuột công thái học không dây | Nguyễn Quỳnh Như | 18/12 | .../100 | [ ] |
-| 9 | [Chọn tai nghe chống ồn chủ động (ANC) cho học tập và làm việc từ xa](https://vanan.id.vn/tai-nghe-chong-on-anc-cach-chon-tot-nhat-cho-hoc-tap/) | Tư vấn mua | tai nghe chống ồn ANC | Nguyễn Quỳnh Như | 18/12 | .../100 | [ ] |
-| 10 | [Cách chọn Hub chuyển đổi Type-C không bị nóng và sụt nguồn](https://vanan.id.vn/hub-chuyen-doi-type-c-cach-chon-tranh-nong-sut-nguon/) | Tư vấn mua | hub chuyển đổi Type-C | Nguyễn Quỳnh Như | 18/12 | .../100 | [ ] |
-| 11 | [Setup góc học tập tối giản (Minimalist Desk) dưới 3 triệu đồng cho sinh viên](https://vanan.id.vn/setup-goc-hoc-tap-toi-gian-minimalist-desk-duoi-3-trieu-dong-cho-sinh-vien/) | Tư vấn mua | setup góc học tập tối giản | Nguyễn Quỳnh Như | 18/12 | .../100 | [ ] |
-| 12 | [So sánh sạc nhanh GaN 65W và 100W: Loại nào phù hợp với laptop?](https://vanan.id.vn/so-sanh-sac-nhanh-gan-65w-va-100w-cho-laptop/) | Đánh giá sản phẩm | sạc nhanh GaN 65W và 100W | Nguyễn Quỳnh Như | 18/12 | .../100 | [ ] |
-| 13 | [Nên mua đèn treo màn hình (Lightbar) hay đèn bàn truyền thống?](https://vanan.id.vn/nen-mua-den-treo-man-hinh-hay-den-ban-truyen-thong/) | Tư vấn mua | đèn treo màn hình lightbar | Nguyễn Quỳnh Như | 18/12 | .../100 | [ ] |
-| 14 | [10 phím tắt Windows 11 giúp sinh viên làm việc nhanh gấp đôi](https://vanan.id.vn/phim-tat-windows-11-cho-sinh-vien/) | Thủ thuật công nghệ | phím tắt Windows 11 | Đỗ Ngọc Thanh Tâm | 18/12 | .../100 | [ ] |
-| 15 | [Cách kiểm tra pin laptop và mẹo kéo dài tuổi thọ pin chuẩn kỹ thuật](https://vanan.id.vn/cach-kiem-tra-pin-laptop-va-meo-keo-dai-tuoi-tho/) | Thủ thuật công nghệ | cách kiểm tra pin laptop | Đỗ Ngọc Thanh Tâm | 18/12 | .../100 | [ ] |
-| 16 | RAM 16GB có còn đủ dùng năm 2026 hay cần nâng cấp lên 32GB? | Kiến thức phần cứng | RAM 16GB hay 32GB | Đỗ Ngọc Thanh Tâm | 14/12 | .../100 | [ ] |
-| 17 | Hướng dẫn tối ưu tốc độ mạng Wi-Fi 6 tại phòng trọ và ký túc xá | Thủ thuật công nghệ | tối ưu mạng Wi-Fi 6 | Đỗ Ngọc Thanh Tâm | 15/12 | .../100 | [ ] |
-| 18 | Màn hình tần số quét 60Hz, 120Hz và 144Hz: Khác biệt thực tế khi sử dụng | Kiến thức phần cứng | màn hình 60Hz 120Hz 144Hz | Đỗ Ngọc Thanh Tâm | 16/12 | .../100 | [ ] |
-| 19 | Hướng dẫn sao lưu dữ liệu học tập an toàn theo quy tắc 3-2-1 | Thủ thuật công nghệ | quy tắc sao lưu 3-2-1 | Đỗ Ngọc Thanh Tâm | 16/12 | .../100 | [ ] |
-| 20 | Công nghệ AI trên laptop hiện đại (NPU) giúp ích gì cho sinh viên? | Tin tức công nghệ | laptop AI NPU cho sinh viên | Đỗ Ngọc Thanh Tâm | 17/12 | .../100 | [ ] |
+| 7 | [Top 5 bàn phím cơ layout 75% đáng mua nhất cho góc làm việc gọn gàng](https://vanan.id.vn/top-5-ban-phim-co-layout-75-dang-mua-nhat-cho-goc-lam-viec-gon-gang/) | Đánh giá sản phẩm | bàn phím cơ layout 75% | Nguyễn Quỳnh Như | 18/12 | 82/100 | [ x] |
+| 8 | [Đánh giá chi tiết chuột công thái học không dây: Có giúp giảm đau cổ tay?](https://vanan.id.vn/danh-gia-chi-tiet-chuot-cong-thai-hoc-khong-day-co-giup-giam-dau-co-tay/) | Đánh giá sản phẩm | chuột công thái học không dây | Nguyễn Quỳnh Như | 18/12 | 82/100 | [ x] |
+| 9 | [Chọn tai nghe chống ồn chủ động (ANC) cho học tập và làm việc từ xa](https://vanan.id.vn/tai-nghe-chong-on-anc-cach-chon-tot-nhat-cho-hoc-tap/) | Tư vấn mua | tai nghe chống ồn ANC | Nguyễn Quỳnh Như | 18/12 | 81/100 | [ x] |
+| 10 | [Cách chọn Hub chuyển đổi Type-C không bị nóng và sụt nguồn](https://vanan.id.vn/hub-chuyen-doi-type-c-cach-chon-tranh-nong-sut-nguon/) | Tư vấn mua | hub chuyển đổi Type-C | Nguyễn Quỳnh Như | 18/12 | 85/100 | [ x] |
+| 11 | [Setup góc học tập tối giản (Minimalist Desk) dưới 3 triệu đồng cho sinh viên](https://vanan.id.vn/setup-goc-hoc-tap-toi-gian-minimalist-desk-duoi-3-trieu-dong-cho-sinh-vien/) | Tư vấn mua | setup góc học tập tối giản | Nguyễn Quỳnh Như | 18/12 | 82/100 | [ x] |
+| 12 | [So sánh sạc nhanh GaN 65W và 100W: Loại nào phù hợp với laptop?](https://vanan.id.vn/so-sanh-sac-nhanh-gan-65w-va-100w-cho-laptop/) | Đánh giá sản phẩm | sạc nhanh GaN 65W và 100W | Nguyễn Quỳnh Như | 18/12 | 88/100 | [x ] |
+| 13 | [Nên mua đèn treo màn hình (Lightbar) hay đèn bàn truyền thống?](https://vanan.id.vn/nen-mua-den-treo-man-hinh-hay-den-ban-truyen-thong/) | Tư vấn mua | đèn treo màn hình lightbar | Nguyễn Quỳnh Như | 18/12 | 86/100 | [x ] |
+| 14 | [10 phím tắt Windows 11 giúp sinh viên làm việc nhanh gấp đôi](https://vanan.id.vn/phim-tat-windows-11-cho-sinh-vien/) | Thủ thuật công nghệ | phím tắt Windows 11 | Đỗ Ngọc Thanh Tâm | 18/12 | 82/100 | [ x] |
+| 15 | [Cách kiểm tra pin laptop và mẹo kéo dài tuổi thọ pin chuẩn kỹ thuật](https://vanan.id.vn/cach-kiem-tra-pin-laptop-va-meo-keo-dai-tuoi-tho/) | Thủ thuật công nghệ | cách kiểm tra pin laptop | Đỗ Ngọc Thanh Tâm | 18/12 | 85/100 | [ x] |
+| 16 | RAM 16GB có còn đủ dùng năm 2026 hay cần nâng cấp lên 32GB? | Kiến thức phần cứng | RAM 16GB hay 32GB | Đỗ Ngọc Thanh Tâm | 14/12 | 82/100 | [ x] |
+| 17 | Hướng dẫn tối ưu tốc độ mạng Wi-Fi 6 tại phòng trọ và ký túc xá | Thủ thuật công nghệ | tối ưu mạng Wi-Fi 6 | Đỗ Ngọc Thanh Tâm | 15/12 | 83/100 | [ x] |
+| 18 | Màn hình tần số quét 60Hz, 120Hz và 144Hz: Khác biệt thực tế khi sử dụng | Kiến thức phần cứng | màn hình 60Hz 120Hz 144Hz | Đỗ Ngọc Thanh Tâm | 16/12 | 85/100 | [ x] |
+| 19 | Hướng dẫn sao lưu dữ liệu học tập an toàn theo quy tắc 3-2-1 | Thủ thuật công nghệ | quy tắc sao lưu 3-2-1 | Đỗ Ngọc Thanh Tâm | 16/12 | 82/100 | [ x] |
+| 20 | Công nghệ AI trên laptop hiện đại (NPU) giúp ích gì cho sinh viên? | Tin tức công nghệ | laptop AI NPU cho sinh viên | Đỗ Ngọc Thanh Tâm | 17/12 | 85/100 | [ x] |
 
 ---
 
