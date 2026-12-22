@@ -4,7 +4,7 @@
 - **Vai trò:** UI/UX Lead, Child Theme `antech-child`, WooCommerce & Giấy phép/Ghi nguồn
 - **Yêu cầu Rubric:** Ghi rõ (1) Hỏi AI việc gì, (2) AI sai hoặc thiếu chỗ nào, (3) Mình đã kiểm tra và sửa thế nào (**tối thiểu 3 lần**).
 
-> **Lưu ý khi hoàn thiện trước ngày 21/12:** Bổ sung thêm ảnh chụp thực tế từ website `vanan.id.vn` và các chi tiết đã tự sửa trong quá trình làm Child Theme, WooCommerce và 7 bài SEO.
+
 
 ---
 
@@ -32,7 +32,7 @@
 ---
 
 ## Lần 3: Kiểm chứng thông số & nguồn ảnh cho bài SEO đánh giá phụ kiện công nghệ
-- **Ngày thực hiện:** `15/12` *(cập nhật tên bài viết thực tế)*
+- **Ngày thực hiện:** `15/12` 
 - **Hỏi AI việc gì:** Nhờ AI gợi ý dàn ý và so sánh thông số sạc nhanh GaN 65W vs 100W cùng gợi ý nguồn hình ảnh minh họa.
 - **AI sai hoặc thiếu chỗ nào:**
   1. AI viết nhầm rằng cổng USB-A truyền thống hỗ trợ chuẩn USB Power Delivery (PD) 100W (thực tế chuẩn USB-PD 100W yêu cầu cổng **USB-C** và dây cáp có chip E-Marker hỗ trợ 5A).
