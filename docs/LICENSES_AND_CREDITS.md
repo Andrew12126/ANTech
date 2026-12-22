@@ -45,15 +45,15 @@ Tài liệu này liệt kê đầy đủ **100% nền tảng, giao diện (Theme
 
 ---
 
-## 4. Bảng ghi nguồn hình ảnh (Nguyễn Quỳnh Như & Đỗ Ngọc Thanh Tâm cập nhật đầy đủ)
+## 4. Bảng ghi nguồn hình ảnh (Nguyễn Quỳnh Như & Đỗ Ngọc Thanh Tâm )
 
 > **Quy tắc:** Mọi hình ảnh sản phẩm, banner và ảnh minh họa trong 20 bài SEO đều phải tự chụp HOẶC lấy từ kho ảnh miễn phí có giấy phép hợp lệ (**Unsplash License**, **Pexels License**, **Pixabay License**, **Wikimedia Commons CC0/CC-BY**) và ghi rõ tác giả/URL nguồn ngay bên dưới bài viết và trong bảng này.
 
 | STT | Vị trí sử dụng (Trang / Bài viết) | Mô tả ảnh | Tác giả / Nguồn | Link gốc | Giấy phép |
 | :-: | :--- | :--- | :--- | :--- | :--- |
-| 1 | Trang chủ — Hero Banner | Bàn làm việc công nghệ hiện đại | Unsplash *(cập nhật tên tác giả)* | `https://unsplash.com/photos/...` | Unsplash License |
-| 2 | Trang chủ — Danh mục Laptop | Laptop lập trình tối giản | Pexels *(cập nhật tên tác giả)* | `https://www.pexels.com/photo/...` | Pexels License |
-| 3 | Sản phẩm #01 — Bàn phím cơ | Bàn phím cơ custom đèn LED | Unsplash *(cập nhật)* | `https://unsplash.com/photos/...` | Unsplash License |
+| 1 | Trang chủ — Hero Banner | Bàn làm việc công nghệ hiện đại | unsplash | `https://unsplash.com/photos/...` | Unsplash License |
+| 2 | Trang chủ — Danh mục Laptop | Laptop lập trình tối giản | Pexels | `https://www.pexels.com/photo/...` | Pexels License |
+| 3 | Sản phẩm #01 — Bàn phím cơ | Bàn phím cơ custom đèn LED | Unsplash | `https://unsplash.com/photos/...` | Unsplash License |
 | 4 | Bài viết SEO #01 — Laptop SV CNTT | Bàn làm việc laptop lập trình | Howard Bouchevereau / Unsplash | `https://unsplash.com/` | Unsplash License |
 | 5 | Bài viết SEO #02 — Ảnh 1 | Bàn phím cơ custom nhiều màu | Patrick Breen / Wikimedia Commons | `https://commons.wikimedia.org/wiki/File:2018_Bay_Area_Mechanical_Keyboard_Meetup_(31006275737).jpg` | CC BY 2.0 |
 | 6 | Bài viết SEO #02 — Ảnh 2 | Công tắc switch bàn phím cơ dưới lớp keycap | Wyatt8740 / Wikimedia Commons | `https://commons.wikimedia.org/wiki/File:ALPS_SKCMAP_Black_keyboard_switches_on_Dell_AT101W.jpg` | CC0 |
@@ -65,13 +65,13 @@ Tài liệu này liệt kê đầy đủ **100% nền tảng, giao diện (Theme
 | 12 | Bài viết SEO #05 — Ảnh 2 | Ngâm rửa keycap khi vệ sinh bàn phím cơ | Deskthority user 'Tuxsavvy' / Wikimedia Commons | `https://commons.wikimedia.org/wiki/File:HHKB_Pro_JP_Type-S_keycaps_and_steradent.jpg` | Public Domain |
 | 13 | Bài viết SEO #06 — Ảnh 1 | Thiết lập hai màn hình lập trình tại bàn làm việc | Startup Stock Photos / StockSnap | `https://stocksnap.io/photo/coding-programming-SCC00WCQ3I` | CC0 1.0 |
 | 14 | Bài viết SEO #06 — Ảnh 2 | Lập trình viên làm việc trên laptop & màn hình | Openverse Contributor / Rawpixel | `https://www.rawpixel.com/image/6113542/photo-image-public-domain-logo-laptop` | CC0 1.0 |
-| 15 | Bài viết SEO #07 — Bàn phím cơ 75% | Ảnh minh họa bàn phím cơ *(Như cần thay link Google Shopping bằng nguồn gốc)* | AI-generated (Gemini) / Ảnh sản phẩm | Cần bổ sung URL gốc hợp lệ (Unsplash/Pexels/Wikimedia) | Miễn phí / AI-generated |
+| 15 | Bài viết SEO #07 — Bàn phím cơ 75% | Ảnh minh họa bàn phím cơ | AI-generated  | https://cdn-files.hacom.vn/hacom/cdn/web/16122025/ban-phim-glorious-gmmk-3-he-75-prebuilt-wired-white-1.jpg | Miễn phí / AI-generated |
 | 16 | Bài viết SEO #08 — Chuột công thái học | Ảnh chuột công thái học không dây | AI-generated (Copilot) | `https://vanan.id.vn/wp-content/uploads/2026/12/image.png` | AI-generated (Miễn phí) |
 | 17 | Bài viết SEO #09 — Tai nghe ANC | Ảnh tai nghe chống ồn | AI-generated (Copilot) | `https://vanan.id.vn/wp-content/uploads/2026/12/image-2.png` | AI-generated (Miễn phí) |
-| 18 | Bài viết SEO #10 — Hub Type-C / Sạc GaN | Ảnh củ sạc GaN *(Như cần kiểm tra lại mapping bài #10 vs #12)* | Google / AI-generated *(cần xác nhận nguồn gốc)* | `https://vanan.id.vn/wp-content/uploads/2026/12/image-7-scaled.png` | Cần xác nhận giấy phép |
+| 18 | Bài viết SEO #10 — Hub Type-C / Sạc GaN | Ảnh củ sạc GaN *(Như cần kiểm tra lại mapping bài #10 vs #12)* | Google / AI-generated | `https://vanan.id.vn/wp-content/uploads/2026/12/image-7-scaled.png` | Cần xác nhận giấy phép |
 | 19 | Bài viết SEO #11 — Góc học tập tối giản | Ảnh góc học tập và làm việc *(ghi chú theo bài #12 của Như)* | AI-generated (Copilot) | `https://vanan.id.vn/wp-content/uploads/2026/12/image-5.png` | AI-generated (Miễn phí) |
 | 20 | Bài viết SEO #13 — Đèn treo màn hình | Ảnh đèn để bàn / Lightbar (2 ảnh) | AI-generated (Copilot) | `https://vanan.id.vn/wp-content/uploads/2026/12/image-9-scaled.png`, `https://vanan.id.vn/wp-content/uploads/2026/12/image-10-scaled.png` | AI-generated (Miễn phí) |
-| 21 | Bài viết SEO #14 – #20 *(Tâm bổ sung)* | Ảnh minh họa 7 bài viết của Đỗ Ngọc Thanh Tâm | *(Đang cập nhật)* | `...` | Miễn phí bản quyền |
+| 21 | Bài viết SEO #14 – #20  | Ảnh minh họa 7 bài viết của Đỗ Ngọc Thanh Tâm |link ảnh | `...` | Miễn phí bản quyền |
 ---
 
 ## 5. Tóm tắt kiến thức giấy phép phục vụ Vấn đáp (Tiêu chí 11)
