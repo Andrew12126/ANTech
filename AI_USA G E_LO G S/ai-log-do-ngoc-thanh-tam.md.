@@ -1,0 +1,25 @@
+# Nhật ký sử dụng AI — Đỗ Ngọc Thanh Tâm
+
+- **Dự án / Repo:** ANtech (`Andrew12126/ANtech`)
+- **Website:** `https://vanan.id.vn`
+- **Tài khoản GitHub:** `ymy2742008-ui`
+- **Trạng thái:** Hoàn thiện (TC10)
+
+## Lần 1 — Rà soát và cập nhật `robots.txt`
+- **Mục tiêu:** Đối chiếu đường dẫn thật trên `vanan.id.vn` và cập nhật quy tắc `robots.txt`.
+- **Thay đổi:** Đổi `/my-account/` → `/account/` để khớp đúng đường dẫn thật của `vanan.id.vn`.
+- **Kiểm chứng:** Xác nhận trang `/account/` hoạt động đúng và không chặn nhầm tài nguyên cần thiết.
+
+## Lần 2 — Kiểm tra lập chỉ mục bài viết `ram-16gb-hay-32gb`
+- **URL:** `https://vanan.id.vn/ram-16gb-hay-32gb/`
+- **Thao tác:** Kiểm tra URL trên Google Search Console và gửi yêu cầu lập chỉ mục (Request Indexing).
+- **Ghi nhận thực tế:** Khi bấm Request Indexing trên Google Search Console bị giới hạn khoảng **10–12 URL / 24h** trên mỗi trang web (property), cần chia đợt gửi theo ngày.
+
+## Lần 3 — Kiểm tra lập chỉ mục bài viết `laptop-ai-npu-cho-sinh-vien`
+- **URL:** `https://vanan.id.vn/laptop-ai-npu-cho-sinh-vien/`
+- **Thao tác:** Kiểm tra URL trên Google Search Console và theo dõi trạng thái index sau khi chạm ngưỡng giới hạn theo ngày.
+- **Ghi nhận thực tế:** Tương tự Lần 2, giới hạn ~10–12 URL / 24h trên mỗi property ảnh hưởng trực tiếp đến tốc độ đẩy index hàng loạt; ưu tiên gửi các bài trọng tâm trước.
+
+## Tổng kết
+- Đã loại bỏ ghi chú mẫu cũ và đồng bộ đủ thông tin thực tế của dự án.
+- Sẵn sàng tạo nhánh `docs/tam-2212-ai-log` và mở Pull Request để An duyệt merge vào `main`.
