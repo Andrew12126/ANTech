@@ -6,6 +6,17 @@ Mọi thay đổi đáng chú ý của dự án **Antech — Website Công Ngh�
 
 ---
 
+## [1.0.2] - 2026-12-22
+
+### Fixed
+- Khắc phục triệt để lỗi **`403 rest_cookie_invalid_nonce` ("Kiểm tra cookie không thành công")** trên **Antech AI Assistant** khi **LiteSpeed Page Cache** lưu mã `X-WP-Nonce` quá hạn hoặc lệch phiên cookie giữa Admin và khách vãng lai.
+- Nâng cấp **`antech-toolkit` lên phiên bản `1.0.2`**: tự động làm mới `X-WP-Nonce` qua **`admin-ajax.php?action=antech_chat_nonce`** (`credentials: 'same-origin'`, `cache: 'no-store'`, header `X-LiteSpeed-Cache-Control: no-cache`) và tự động thử lại gửi tin nhắn tối đa **1 lần** nếu gặp mã lỗi `rest_cookie_invalid_nonce` hoặc `antech_invalid_nonce`.
+
+### Security
+- Endpoint làm mới nonce kiểm tra trạng thái bật chatbot và đối chiếu **Same-Origin** qua header `Origin` khớp với `home_url()`; vẫn giữ nguyên toàn bộ cơ chế bảo mật API Key (`wp_options`), `X-WP-Nonce`, rate-limiting `15` lượt/phút/IP và `textContent` chống XSS.
+
+---
+
 ## [1.0.1] - 2026-12-21
 
 ### Added
@@ -39,5 +50,6 @@ Mọi thay đổi đáng chú ý của dự án **Antech — Website Công Ngh�
 - Tích hợp **Rank Math SEO** (`sitemap_index.xml`, `robots.txt`) và **Site Kit by Google** kết nối **Google Analytics 4 (GA4)** cùng **Google Search Console (GSC)**.
 - Khởi tạo bộ tài liệu OSS cốt lõi trong `docs/`: báo cáo giấy phép & ghi nguồn, bảo mật & sao lưu, SEO & tốc độ, quy trình Pull Request OSS, hướng dẫn triển khai, bộ ôn vấn đáp & thao tác 10 phút, và 3 nhật ký sử dụng AI có trách nhiệm.
 
+[1.0.2]: https://github.com/Andrew12126/ANTech/compare/v1.0.1...v1.0.2
 [1.0.1]: https://github.com/Andrew12126/ANTech/compare/v1.0.0...v1.0.1
 [1.0.0]: https://github.com/Andrew12126/ANTech/releases/tag/v1.0.0

@@ -66,6 +66,60 @@
 		}
 	});
 
+	function refreshNonce() {
+		var separator = config.ajaxUrl.indexOf('?') === -1 ? '?' : '&';
+		return fetch(config.ajaxUrl + separator + 'action=antech_chat_nonce', {
+			method: 'GET',
+			credentials: 'same-origin',
+			cache: 'no-store'
+		})
+			.then(function (res) {
+				return res.json();
+			})
+			.then(function (payload) {
+				if (payload && payload.success && payload.data && payload.data.nonce) {
+					config.nonce = payload.data.nonce;
+					return true;
+				}
+				return false;
+			});
+	}
+
+	function sendChat(message, canRetry) {
+		return fetch(config.restUrl, {
+			method: 'POST',
+			credentials: 'same-origin',
+			headers: {
+				'Content-Type': 'application/json',
+				'X-WP-Nonce': config.nonce
+			},
+			body: JSON.stringify({ message: message })
+		}).then(function (response) {
+			return response
+				.json()
+				.catch(function () {
+					return {};
+				})
+				.then(function (data) {
+					var isNonceError =
+						response.status === 403 &&
+						data &&
+						(data.code === 'rest_cookie_invalid_nonce' || data.code === 'antech_invalid_nonce');
+
+					if (isNonceError && canRetry && config.ajaxUrl) {
+						return refreshNonce().then(function (refreshed) {
+							if (refreshed) {
+								return sendChat(message, false);
+							}
+							return data;
+						});
+					}
+
+					return data;
+				});
+		});
+	}
+
 	form.addEventListener('submit', function (event) {
 		event.preventDefault();
 		var message = input.value.trim();
@@ -80,17 +134,7 @@
 
 		var loadingEl = appendMessage('Đang suy nghĩ...', 'bot');
 
-		fetch(config.restUrl, {
-			method: 'POST',
-			headers: {
-				'Content-Type': 'application/json',
-				'X-WP-Nonce': config.nonce
-			},
-			body: JSON.stringify({ message: message })
-		})
-			.then(function (response) {
-				return response.json();
-			})
+		sendChat(message, true)
 			.then(function (data) {
 				loadingEl.textContent = (data && data.reply)
 					? data.reply

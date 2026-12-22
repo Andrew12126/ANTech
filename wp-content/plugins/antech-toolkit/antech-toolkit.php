@@ -3,7 +3,7 @@
  * Plugin Name:       Antech Toolkit & AI Assistant
  * Plugin URI:        https://vanan.id.vn/
  * Description:       Plugin tu phat trien cho du an OSS Antech (vanan.id.vn): nut lien he noi Zalo/Facebook/Hotline, shortcode bang thong so ky thuat [antech_specs], va tro ly AI Chatbot ket noi Google Gemini API bao mat qua WordPress REST API.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Antech OSS Team (Nguyen Van An, Nguyen Quynh Nhu, Do Ngoc Thanh Tam)
@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit; // Chan truy cap truc tiep file PHP.
 }
 
-define( 'ANTECH_TOOLKIT_VERSION', '1.0.1' );
+define( 'ANTECH_TOOLKIT_VERSION', '1.0.2' );
 define( 'ANTECH_TOOLKIT_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ANTECH_TOOLKIT_URL', plugin_dir_url( __FILE__ ) );
 define( 'ANTECH_TOOLKIT_OPTION', 'antech_toolkit_options' );

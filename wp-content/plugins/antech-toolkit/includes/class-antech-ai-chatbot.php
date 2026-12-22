@@ -17,8 +17,39 @@ class Antech_AI_Chatbot {
 
 	public function __construct() {
 		add_action( 'rest_api_init', array( $this, 'register_rest_routes' ) );
+		add_action( 'wp_ajax_antech_chat_nonce', array( $this, 'handle_nonce_refresh' ) );
+		add_action( 'wp_ajax_nopriv_antech_chat_nonce', array( $this, 'handle_nonce_refresh' ) );
 		add_action( 'wp_enqueue_scripts', array( $this, 'enqueue_scripts' ) );
 		add_action( 'wp_footer', array( $this, 'render_chatbot_widget' ) );
+	}
+
+	/**
+	 * Cap lai X-WP-Nonce moi qua admin-ajax.php (luon doc dung phien cookie Admin/Guest, khong bi page cache dong bang).
+	 */
+	public function handle_nonce_refresh() {
+		nocache_headers();
+		if ( ! headers_sent() ) {
+			header( 'X-LiteSpeed-Cache-Control: no-cache' );
+		}
+
+		$options = antech_toolkit_get_options();
+		if ( empty( $options['enable_ai_chatbot'] ) ) {
+			wp_send_json_error( array( 'message' => 'Trợ lý AI hiện đang tạm tắt.' ), 403 );
+		}
+
+		$site_host = wp_parse_url( home_url(), PHP_URL_HOST );
+		if ( ! empty( $_SERVER['HTTP_ORIGIN'] ) && $site_host ) {
+			$origin_host = wp_parse_url( esc_url_raw( wp_unslash( $_SERVER['HTTP_ORIGIN'] ) ), PHP_URL_HOST );
+			if ( ! $origin_host || strtolower( $origin_host ) !== strtolower( $site_host ) ) {
+				wp_send_json_error( array( 'message' => 'Origin không hợp lệ.' ), 403 );
+			}
+		}
+
+		wp_send_json_success(
+			array(
+				'nonce' => wp_create_nonce( 'wp_rest' ),
+			)
+		);
 	}
 
 	/**
@@ -276,6 +307,7 @@ class Antech_AI_Chatbot {
 			'AntechChatbotConfig',
 			array(
 				'restUrl' => esc_url_raw( rest_url( 'antech/v1/chat' ) ),
+				'ajaxUrl' => esc_url_raw( admin_url( 'admin-ajax.php' ) ),
 				'nonce'   => wp_create_nonce( 'wp_rest' ),
 				'botName' => $options['bot_name'],
 				'welcome' => $options['bot_welcome'],
