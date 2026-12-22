@@ -10,7 +10,7 @@ Tài liệu này liệt kê đầy đủ **100% nền tảng, giao diện (Theme
 
 | Thành phần | Nhà phát triển | Phiên bản / Nguồn tải | Giấy phép | Ghi chú |
 | :--- | :--- | :--- | :--- | :--- |
-| **WordPress Core** | WordPress Foundation | `wordpress.org` (6.x) | GPL-2.0-or-later | CMS mã nguồn mở |
+| **WordPress Core** | WordPress Foundation | [`wordpress.org` (6.x)] | GPL-2.0-or-later | CMS mã nguồn mở |
 | **Astra** *(Parent Theme)* | Brainstorm Force | `wordpress.org/themes/astra/` | GPL-2.0-or-later | Bản miễn phí chính chủ |
 | **Antech Child** *(Child Theme)* | Antech OSS Team | Repo GitHub nhóm | GPL-2.0-or-later | Tùy biến giao diện & WooCommerce hooks |
 
@@ -65,8 +65,15 @@ Tài liệu này liệt kê đầy đủ **100% nền tảng, giao diện (Theme
 | 12 | Bài viết SEO #05 — Ảnh 2 | Ngâm rửa keycap khi vệ sinh bàn phím cơ | Deskthority user 'Tuxsavvy' / Wikimedia Commons | `https://commons.wikimedia.org/wiki/File:HHKB_Pro_JP_Type-S_keycaps_and_steradent.jpg` | Public Domain |
 | 13 | Bài viết SEO #06 — Ảnh 1 | Thiết lập hai màn hình lập trình tại bàn làm việc | Startup Stock Photos / StockSnap | `https://stocksnap.io/photo/coding-programming-SCC00WCQ3I` | CC0 1.0 |
 | 14 | Bài viết SEO #06 — Ảnh 2 | Lập trình viên làm việc trên laptop & màn hình | Openverse Contributor / Rawpixel | `https://www.rawpixel.com/image/6113542/photo-image-public-domain-logo-laptop` | CC0 1.0 |
-| 15 | Bài viết SEO #07 – #20 *(Như & Tâm bổ sung)* | *(Ảnh cho 14 bài của Như & Tâm)* | Tự chụp / Unsplash / Pexels / Wikimedia | `...` | Miễn phí bản quyền |
-
+| 15 | SEO #07 - Bàn phím cơ 75% | Ảnh minh họa bàn phím cơ | gemini| https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTl1L8uuLB1lVZ6d5U4KAvrpWZo2FmZ2iNvwnklsR5PhFfVbKu5-y1QFqH0-dqBAeb0jwyhN64 https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTmIcKw_0u4Sy3QEyFXQ85aa0b7oAy9yAEkcQKwJJIi5epmRfiAarZ-A9WMzRPaxKwX_WFBtYCS <img width="328" height="328" alt="image" src="https://github.com/user-attachments/assets/872896f0-5a72-44d5-a239-e0c6cb6e120d" />https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ5oXk-mt2uLqa42mEhmbBQJVZQTKcXN88hSfrhS5V4tF6T2rlLac7oM0oHeDM1KljIRbeGeCps https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRoAkk9Iu5rbXKCUDkL6obCRXjszabTOCAs1wEgJivj6Csov7CFZv37umB6Y0FkopZaKN5BJexN
+| miễn phí|
+| 16 | SEO #08 - Chuột công thái học | Ảnh chuột công thái học không dây | copilot | https://vanan.id.vn/wp-content/uploads/2026/12/image.png <img width="474" height="474" alt="image" src="https://github.com/user-attachments/assets/7fcce4db-82d9-4642-b9aa-9a4b1bbbdce3" />
+| miễn phí |
+| 17| SEO #09 - Tai nghe ANC | Ảnh tai nghe chống ồn |copilot |(https://vanan.id.vn/wp-content/uploads/2026/12/image-2.png) | miễn phí |
+| 18 | SEO #10 - Sạc GaN | Ảnh củ sạc GaN |google|https://vanan.id.vn/wp-content/uploads/2026/12/image-7-scaled.png <img width="1200" height="675" alt="image" src="https://github.com/user-attachments/assets/9430a68b-ed5f-42e1-881f-f4f12384e3d0" />
+| miễn phí  |
+| 20 | SEO #12 - Góc học tập | Ảnh góc học tập và làm việc | copilot | (https://vanan.id.vn/wp-content/uploads/2026/12/image-5.png) | miễn phí | 
+| 21| SEO #13 - Chọn đèn để bàn |Ảnh đèn để bàn  | copilot|(https://vanan.id.vn/wp-content/uploads/2026/12/image-9-scaled.png) https://vanan.id.vn/wp-content/uploads/2026/12/image-10-scaled.png| miễn phí  |
 ---
 
 ## 5. Tóm tắt kiến thức giấy phép phục vụ Vấn đáp (Tiêu chí 11)
